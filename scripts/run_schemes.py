@@ -4,7 +4,7 @@
 
 Writes data/scheme_matches.csv (every best match with its score), data/outlines.csv (one row per outline),
 data/official_counts.csv, data/work/outlines_status.parquet and review/needs_review.csv. Fill in the "decision" column
-of needs_review.csv with yes or no and run this again: the answers are kept and used.
+of needs_review.csv with yes or no, say why in "reason", and run this again: the answers are kept and used.
 """
 import json
 import re
@@ -45,15 +45,17 @@ def official():
         assert set(badges) <= BADGES, f'new wording on the CDA page: {badges}'
         ok = badges in (['LOP: Approved', 'NOC: Issued'], ['LOP: Approved', 'NOC: Approved'])  # one entry shows no NOC line
         rows.append(('CDA', 'CDA registered', a.get_text(strip=True), 'approved' if ok else 'approval incomplete',
-                     '; '.join(badges + [' '.join(card.p.get_text().split()).split('Area:')[-1].strip()])))
+                     '; '.join(badges + [' '.join(card.p.get_text().split()).split('Area:')[-1].strip()]),
+                     ' '.join(card.p.get_text(' ').split()).split('Area:')[0].strip(' |')))
     for li in soup('cda_illegal-housing-schemes.html').select('section.ihs-zone li'):
-        rows.append(('CDA', 'CDA illegal', ' '.join(li.get_text().split()), 'illegal', ''))
+        rows.append(('CDA', 'CDA illegal', ' '.join(li.get_text().split()), 'illegal', '', ''))
     for kind, status in (('approved', 'approved'), ('unapproved', 'unapproved'), ('illegal', 'illegal')):
         for page in json.loads((RAW / 'official' / f'rda_{kind}.json').read_text(encoding='utf-8')):
             for s in page['societies']:
                 assert s['status'] == kind
-                rows.append(('RDA', f'RDA {kind}', ' '.join(s['name'].split()), status, s['statusDescription']))
-    return pd.DataFrame(rows, columns=['authority', 'list', 'official_name', 'official_status', 'note'])
+                rows.append(('RDA', f'RDA {kind}', ' '.join(s['name'].split()), status, s['statusDescription'],
+                             ' '.join((s.get('location') or '').split())))
+    return pd.DataFrame(rows, columns=['authority', 'list', 'official_name', 'official_status', 'note', 'location'])
 
 
 def main():
@@ -69,7 +71,7 @@ def main():
     answers = {}
     if REVIEW_CSV.exists():
         old = pd.read_csv(REVIEW_CSV, dtype=str, keep_default_na=False)
-        answers = {tuple(r[k] for k in KEY): r['decision'].strip().lower() for r in old.to_dict('records')}
+        answers = {tuple(r[k] for k in KEY): (r['decision'].strip().lower(), r.get('reason', '')) for r in old.to_dict('records')}
 
     rows = []
     for o in g.itertuples():
@@ -96,16 +98,16 @@ def main():
             shown = WITHHELD if PERSON.search(e.official_name) else e.official_name
             if d == 'no match':
                 shown = ''  # a name this far off says nothing about either place
-            answer = answers.get((o.osm_id, kind, shown), '')
+            answer, reason = answers.get((o.osm_id, kind, shown), ('', ''))
             if d == 'needs review' and answer in ('yes', 'no'):
                 d = 'accepted' if answer == 'yes' else 'no match'
             rows.append((o.osm_id, o.name, round(o.ha, 1), kind, shown, e.official_status if shown else '', e.note if shown else '', round(s, 1), here, d,
-                         answer))
+                         e.location if shown else '', answer, reason))
     m = pd.DataFrame(rows, columns=['osm_id', 'osm_name', 'hectares', 'list', 'official_name', 'official_status', 'note',
-                                    'score', 'in_authority_area', 'result', 'decision'])
-    # a weak best match in the wrong area says nothing
-    m = m[~((m.result == 'needs review') & ~m.in_authority_area & (m.score < 90))]
-    m.drop(columns='decision').to_csv(DATA / 'scheme_matches.csv', index=False, lineterminator='\n')
+                                    'score', 'in_authority_area', 'result', 'official_location', 'decision', 'reason'])
+    # a weak best match in the wrong area says nothing, unless it has been looked at by hand
+    m = m[~((m.result == 'needs review') & ~m.in_authority_area & (m.score < 90) & (m.reason == ''))]
+    m.drop(columns=['official_location', 'decision', 'reason']).to_csv(DATA / 'scheme_matches.csv', index=False, lineterminator='\n')
     def group(o):
         mine = m[m.osm_id == o.osm_id]
         found = set(mine[mine.result == 'accepted'].official_status)
@@ -129,7 +131,7 @@ def main():
     g['group'] = [group(o) for o in g.itertuples()]
     g.to_parquet(WORK / 'outlines_status.parquet')
     m['current_group'] = m.osm_id.map(dict(zip(g.osm_id, g.group)))
-    todo = m[(m.result == 'needs review') | (m.decision != '')].sort_values(['hectares', 'score'], ascending=False)
+    todo = m[(m.result == 'needs review') | (m.reason != '')].sort_values(['hectares', 'score'], ascending=False)
     todo.drop(columns='result').to_csv(REVIEW_CSV, index=False, encoding='utf-8-sig', lineterminator='\n')
     out = g.drop(columns=['geometry', 'village']).round({'ha': 1, 'approved_ha': 1, 'share_ict': 3})
     out.to_csv(DATA / 'outlines.csv', index=False, lineterminator='\n')

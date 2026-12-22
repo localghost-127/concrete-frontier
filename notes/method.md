@@ -63,22 +63,23 @@ Distances are to the nearest of the five roads in `config/osm_tags.yaml`, worked
 
 ## Matches settled by hand
 
-`review/needs_review.csv` holds the close names and the decision on each: 21 yes, 31 no, 36 left blank. A yes needed the same distinctive name and one more thing that fits. Nine outlines joined the "illegal" group this way:
+`review/needs_review.csv` holds the close names and the decision on each: 27 yes, 46 no, 16 left blank. The reason for each is in the file, along with the location the list gives. Where a decision puts an area in the "illegal" group, it rests on:
 
 - Police Foundation: CDA's entry says O-9, and OpenStreetMap has "O-9 NPF Islamabad" inside the outline.
+- Police Foundation Housing Society, a separate outline: RDA's entry says Rawat, which is 2.4 km from it.
 - Gulberg Town: CDA's entry says Lehtrar Road, which touches the outline.
 - PWD Housing Society: CDA's illegal list has one PWD entry, Pak PWD Employees Housing Scheme, under Zone 5, and this is the only PWD scheme mapped there.
-- Safari Homes and Khalid Block: RDA's entry names the two together, and on the map they are neighbours.
+- Safari Homes and Khalid Block: RDA's entry names the two together, at Takht Pari, and on the map they are neighbours. One of the Safari Homes sectors, E, is on the Islamabad side of the boundary, but it belongs to the same scheme.
 
 A no means a different name, or another phase or place. A blank means the outline could be the listed phase or its neighbour, or that two entries fit equally well.
 
 ## Spot check
 
-`review/spot_check.csv` has 25 cells converted by 2021 and 25 that were never built in any annual map and aren't built in WorldCover 2021, drawn at random within each tehsil. Land that only WorldCover calls built isn't sampled. Each place was viewed in Google Earth at the last image before the end of 2017 and before the end of 2021, in a view about 600 m wide with the cell at the centre. The image dates are in the file; three views hadn't finished loading, so their dates are blank. Where the 2021 view was from 2018, a 2022 image was used instead.
+`review/spot_check.csv` has 25 cells converted by 2021 and 25 that were never built in any annual map and aren't built in WorldCover 2021, drawn at random within each tehsil. Land that only WorldCover calls built isn't sampled. Each place was viewed in Google Earth at the last image before the end of 2017 and before the end of 2021, in a view about 600 m wide with the cell at the centre. The image dates are in the file; three views hadn't finished loading, so their dates are blank. Where the 2021 view was from 2018, a 2022 image was used instead. Five "2021" images are from 2020. Two of those are converted cells, so I had them looked at again on a September 2022 image, after the answers were known: both were still fields.
 
-- An AI model (Claude) read the images once. The readings were committed before they were joined to `review/spot_check_key.csv`, which has the map's answers. There was no second reader.
+- An AI model (Claude) read the images once. The readings were committed before they were joined to `review/spot_check_key.csv`, which has the map's answers. That file was already in the repository. There was no second reader.
 - Classes: *open*; *laid out* (housing streets or plots, or ground graded for them); *settled* (a yard, street, plot or cleared lot in or beside a development); *building*. "Settled" is generous, because the annual maps mean whole settled areas.
 - Converted cells: 15 open in 2021, 5 changed from open to settled, 5 already laid out or built in 2017. Unchanged cells: 24 of 25 open in 2021, none changed.
-- Weighted by each tehsil's converted area, 20% (9–39%) changed from open to settled, which is 25 to 113 km² of the 289 km². Counting everything settled by 2021, whenever it began, gives 39% (23–59%).
+- Weighted by each tehsil's converted area, 20% (9–39%) changed from open to settled, which is 25 to 113 km² of the 289 km². Counting everything settled by 2021, whenever it began, gives 39% (23–59%, 66 to 170 km²). Leaving out the two borderline places gives 12% (4–31%, 13 to 89 km²).
 - The intervals are 95% Wilson intervals with the sample size reduced for uneven weights. They cover sampling only, not misread images. Two of the five changed places (a lot cleared beside a road, and ground cleared beside a house) are borderline, and so is one open one (a terrace between houses).
-- With no changes among 25 unchanged places, the check can't measure conversion the maps missed.
+- With none going from open to settled among 25 unchanged places, the check can't measure conversion the maps missed.

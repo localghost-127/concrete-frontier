@@ -135,6 +135,7 @@ def compute():
     r['settled_in_review_n'] = todo[todo.current_group != 'needs review'].osm_id.nunique()
     r['illegal_dominant_share'] = 100 * named.annual_maps_ha['Yar Muhammad Society'] / o[o.group == 'illegal'].annual_maps_ha.sum()
     r['illegal_no_change_n'] = int((o[o.group == 'illegal'].annual_maps_to_2022_ha == 0).sum())
+    r['blue_2022_share'] = 100 * named.annual_maps_to_2022_ha['Blue World City'] / o[o.group == 'illegal'].annual_maps_to_2022_ha.sum()
     for s in o[o.group == 'CDA sector'].itertuples():
         r.update({f'sector {s.name}_{k}': r.get(f'sector {s.name}_{k}', 0) + v for k, v in (
             ('low', s.both_ha), ('annual', s.annual_maps_ha), ('high', s.either_ha))})
@@ -154,7 +155,8 @@ def spot_check(converted_cells, annual_km2):
     # each point stands for its share of its tehsil's converted land
     t = d.tehsil[on_map]
     weight = t.map(converted_cells) / t.map(t.value_counts())
-    for k, hit in (('new', new), ('settled', d.class_2021 != 'open')):
+    firm = new & ~d.notes.fillna('').str.contains('borderline')
+    for k, hit in (('new', new), ('firm', firm), ('settled', d.class_2021 != 'open'), ('open', d.class_2021 == 'open')):
         r.update({f'spot_{k}_{i}': 100 * v for i, v in zip(('share', 'low', 'high'), weighted_share(hit[on_map], weight))})
         r.update({f'spot_{k}_{i}_km2': r[f'spot_{k}_{i}'] / 100 * annual_km2 for i in ('share', 'low', 'high')})
     return r

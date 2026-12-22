@@ -1,4 +1,4 @@
-﻿id,tehsil,lat,lon,google_earth,class_2017,class_2021,image_2017,image_2021,what_is_there_2017,what_is_there_2021,notes
+id,tehsil,lat,lon,google_earth,class_2017,class_2021,image_2017,image_2021,what_is_there_2017,what_is_there_2021,notes
 1,Islamabad Capital Territory,33.701081,73.030096,"https://earth.google.com/web/search/33.701081,73.030096",open,open,2017-12-07,2021-12-13,trees beside a clearing,same,
 2,Taxila,33.737892,72.746701,"https://earth.google.com/web/search/33.737892,72.746701",open,open,2017-12-25,2021-12-30,field,field,
 3,Gujar Khan,33.157824,73.232108,"https://earth.google.com/web/search/33.157824,73.232108",open,open,2017-03-17,2022-01-01,edge of a field,same,
@@ -20,7 +20,7 @@
 19,Kotli Sattian,33.773348,73.407561,"https://earth.google.com/web/search/33.773348,73.407561",open,open,2017-08-16,2021-12-30,"slope beside a track, houses about 50 m away",same,
 20,Taxila,33.805041,72.851439,"https://earth.google.com/web/search/33.805041,72.851439",open,open,2017-12-25,2021-12-13,grove inside a village,same,
 21,Gujar Khan,33.182045,73.280849,"https://earth.google.com/web/search/33.182045,73.280849",open,open,2017-03-17,2021-12-01,field,field,
-22,Gujar Khan,33.116473,73.319959,"https://earth.google.com/web/search/33.116473,73.319959",open,open,2017-03-17,2020-09-22,small field at the edge of a village,same,
+22,Gujar Khan,33.116473,73.319959,"https://earth.google.com/web/search/33.116473,73.319959",open,open,2017-03-17,2020-09-22,small field at the edge of a village,same,"2021 view is a 2020 image; looked at again on the 18 Sep 2022 image, after the answers were known: still a field"
 23,Kahuta,33.604042,73.543566,"https://earth.google.com/web/search/33.604042,73.543566",open,open,2017-03-17,,rocky stream bed,same,"2021 image not fully loaded, date not shown"
 24,Murree,33.894538,73.406826,"https://earth.google.com/web/search/33.894538,73.406826",open,open,2017-10-17,2021-12-01,grassy slope,same,
 25,Murree,33.882263,73.413001,"https://earth.google.com/web/search/33.882263,73.413001",open,open,2017-10-17,2021-12-01,trees and terraces,same,
@@ -32,7 +32,7 @@
 31,Rawalpindi City,33.558926,72.864556,"https://earth.google.com/web/search/33.558926,72.864556",laid out,settled,2017-12-25,2021-12-13,ground already being graded,unpaved street of a housing layout,
 32,Kallar Syedan,33.433446,73.585361,"https://earth.google.com/web/search/33.433446,73.585361",open,open,2017-03-17,2020-12-29,wooded slope,same,
 33,Rawalpindi Saddar,33.217909,72.793278,"https://earth.google.com/web/search/33.217909,72.793278",open,open,2017-11-05,2021-11-19,edge of a field,same,
-34,Kallar Syedan,33.435334,73.449153,"https://earth.google.com/web/search/33.435334,73.449153",open,open,2017-03-17,2020-12-29,field,field,
+34,Kallar Syedan,33.435334,73.449153,"https://earth.google.com/web/search/33.435334,73.449153",open,open,2017-03-17,2020-12-29,field,field,"2021 view is a 2020 image; looked at again on the 18 Sep 2022 image, after the answers were known: still a field"
 35,Kahuta,33.549359,73.503125,"https://earth.google.com/web/search/33.549359,73.503125",open,open,2017-03-17,2021-11-22,gully between terraces,same,
 36,Islamabad Capital Territory,33.583191,73.156681,"https://earth.google.com/web/search/33.583191,73.156681",open,open,2017-12-07,2021-12-13,field near a village,field,
 37,Islamabad Capital Territory,33.646577,73.230158,"https://earth.google.com/web/search/33.646577,73.230158",open,settled,2017-12-31,2021-12-13,edge of a field beside a track,empty plot in a housing layout under construction,

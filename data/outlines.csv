@@ -104,16 +104,16 @@ way/345835143,"Pines Valley, Mallot Sattian",176.9,0.0,0.0,no match on the lists
 way/365469332,Ayub Colony,9.2,0.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/374254985,CDA Colony,3.9,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/396565497,"B - Block, New City, Phase 2",9.3,0.0,194.1,approved,0.06,0.0,0.06,0.06,0.06
-way/441166723,Awami Villas 1,4.1,0.0,0.0,needs review,0.4,0.23,0.4,0.4,0.4
+way/441166723,Awami Villas 1,4.1,0.0,0.0,no match on the lists,0.4,0.23,0.4,0.4,0.4
 way/441166833,Sector F Safari Homes,11.3,0.0,0.0,illegal,0.48,0.46,0.48,0.48,0.48
-way/441169835,Awami Villas 2,6.6,0.0,0.0,needs review,2.51,1.19,2.49,2.49,2.51
+way/441169835,Awami Villas 2,6.6,0.0,0.0,no match on the lists,2.51,1.19,2.49,2.49,2.51
 way/441253599,Zaraj Town Housing Society,75.6,1.0,79.1,approved,10.34,1.83,7.88,8.07,8.46
 way/441284307,Safari Valley Abu Bakar Block,55.5,0.0,313.6,approved,0.09,0.02,0.09,0.09,0.09
 way/441285651,Khalid Block,11.5,0.0,0.0,illegal,4.03,1.54,4.03,4.03,4.03
 way/441286128,Sector C Safari Homes,8.9,0.0,0.0,illegal,0.5,0.41,0.5,0.5,0.5
-way/441292138,Rafi Villas,1.2,1.0,0.0,no match on the lists,0.37,0.34,0.37,0.37,0.37
+way/441292138,Rafi Villas,1.2,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/441415789,Safari Valley Ali Block,36.6,0.0,313.6,approved,0.9,0.8,0.9,0.9,0.9
-way/441423523,Safari Valley Rafi Block,49.8,0.705,0.0,needs review,6.59,3.64,6.28,6.28,6.29
+way/441423523,Safari Valley Rafi Block,49.8,0.705,313.6,lists disagree,6.96,3.98,6.65,6.65,6.66
 way/483474124,Canyon Views,73.1,1.0,0.0,no match on the lists,17.67,1.0,9.36,9.4,13.92
 way/489454156,Qaziabad,8.0,0.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/492719314,Al-Noor Block,23.1,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
@@ -127,7 +127,7 @@ way/498929191,Government Employees Cooperative Housing Society,30.1,1.0,0.0,no m
 way/498929202,Shahzad Town,28.2,1.0,0.0,no match on the lists,0.21,0.0,0.0,0.0,0.06
 way/498938188,I-16,309.2,1.0,0.0,CDA sector,76.98,9.23,14.4,24.96,27.8
 way/498938189,Gulshan - E - Fatima,26.4,0.0,14.1,larger than approved,23.42,2.62,15.89,15.98,18.49
-way/498938191,F O E C H S,69.3,0.0,0.0,needs review,69.11,8.07,25.18,30.83,49.5
+way/498938191,F O E C H S,69.3,0.0,82.9,approved,69.11,8.07,25.18,30.83,49.5
 way/498938223,Sheikhpur,11.6,0.0,0.0,no match on the lists,4.72,0.0,1.77,1.77,1.86
 way/498938224,Chakra,63.6,0.0,0.0,no match on the lists,3.49,0.08,3.12,3.12,3.43
 way/498938229,Dhok Kak,14.6,0.0,0.0,no match on the lists,4.12,0.37,3.49,3.49,4.02
@@ -193,8 +193,8 @@ way/780222413,PHA Apartments,3.4,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0
 way/782451004,DHA Phase III,49.8,0.004,0.0,no match on the lists,47.89,0.71,29.63,29.63,33.9
 way/788653007,Police Lines,20.4,0.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/810454626,Railway Divisional Headquarters,2.2,0.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
-way/820412514,MPCHS Block-A,91.7,0.852,0.0,needs review,26.98,0.85,18.05,18.38,19.71
-way/820414071,MPCHS Block-B,144.8,0.842,0.0,needs review,3.07,0.04,3.07,3.07,3.07
+way/820412514,MPCHS Block-A,91.7,0.852,0.0,no match on the lists,26.98,0.85,18.05,18.38,19.71
+way/820414071,MPCHS Block-B,144.8,0.842,0.0,no match on the lists,3.07,0.04,3.07,3.07,3.07
 way/820434665,G-13/4,65.4,1.0,0.0,CDA sector,2.38,0.22,2.38,2.38,2.38
 way/820435352,G-13/1,55.8,1.0,0.0,CDA sector,0.0,0.0,0.0,0.0,0.0
 way/820436237,G-13/2,75.8,1.0,0.0,CDA sector,0.38,0.0,0.38,0.38,0.38
@@ -222,7 +222,7 @@ way/888217862,Sector A,103.9,0.0,0.0,name too general,93.27,13.77,61.59,62.11,66
 way/888220033,Sector C,71.4,0.0,0.0,name too general,12.8,4.77,12.8,12.8,12.8
 way/888220717,Sector B,37.6,0.0,0.0,name too general,26.64,5.0,26.08,26.08,26.63
 way/888224204,Sector D,48.4,0.0,0.0,name too general,0.52,0.09,0.52,0.52,0.52
-relation/12138172,Bahria Town Awami Villas 3,60.1,0.0,0.0,needs review,56.66,1.14,7.43,7.81,25.97
+relation/12138172,Bahria Town Awami Villas 3,60.1,0.0,0.0,no match on the lists,56.66,1.14,7.43,7.81,25.97
 way/892388483,Sector F,492.5,0.0,0.0,name too general,435.62,4.14,46.56,47.34,116.35
 way/894217563,Capital Smart City,2602.5,0.0,373.1,larger than approved,2443.11,1.09,17.0,25.54,73.34
 way/894298908,Block B,10.8,1.0,0.0,name too general,0.0,0.0,0.0,0.0,0.0
@@ -251,9 +251,9 @@ way/899740002,Media Town,78.1,0.868,0.0,no match on the lists,0.16,0.0,0.16,0.16
 way/899747384,CBR Town,48.6,1.0,85.4,approved,4.84,0.03,0.52,0.52,0.52
 way/899749971,Phase 6,23.7,1.0,0.0,name too general,0.0,0.0,0.0,0.0,0.0
 way/899750866,Phase 5,54.4,1.0,0.0,name too general,0.0,0.0,0.0,0.0,0.0
-way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,1.0,0.0,needs review,0.0,0.0,0.0,0.0,0.0
+way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/899755156,CBR Town Block B,16.1,1.0,85.4,approved,0.0,0.0,0.0,0.0,0.0
-way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,1.0,0.0,needs review,0.0,0.0,0.0,0.0,0.0
+way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/899885612,D-18 Engineering Co-Operative,242.6,0.0,0.0,needs review,145.98,19.19,89.61,91.61,106.65
 way/899887280,Margalla View,105.6,0.761,0.0,approval incomplete,18.07,3.99,16.76,16.84,17.44
 way/899888548,Cabinet Division Employees CHS,226.0,1.0,222.8,approved,85.83,10.1,69.98,70.69,72.05
@@ -306,7 +306,7 @@ way/1134245679,Eighteen Islamabad,183.7,0.0,244.8,approved,183.68,2.43,56.18,56.
 way/1134745334,DHA IV: River View South Block,402.7,0.0,0.0,no match on the lists,402.62,0.11,2.34,2.88,3.8
 way/1134745405,DHA Phase 4,226.1,0.001,0.0,no match on the lists,225.48,0.12,3.49,3.56,7.61
 way/1135984804,OPF Housing,165.9,1.0,236.9,approved,165.82,4.23,17.76,32.43,23.51
-way/1144636896,Police Foundation Housing Society,16.6,0.0,0.0,needs review,14.44,0.0,0.64,0.64,1.01
+way/1144636896,Police Foundation Housing Society,16.6,0.0,0.0,illegal,14.44,0.0,0.64,0.64,1.01
 way/1144636902,"NGCP 500kV Grid Station Colony, Chakbeli Mor, Rawat, Islamabad",10.9,0.0,0.0,no match on the lists,3.56,0.02,1.54,1.54,1.67
 way/1145184436,Golf Course,50.6,1.0,0.0,name too general,50.35,0.01,0.63,0.63,0.63
 way/1146769998,Khana Badosh Basti,1.1,1.0,0.0,no match on the lists,0.84,0.0,0.84,0.84,0.84
@@ -324,8 +324,8 @@ way/1296560834,French Housing Society,9.7,0.0,5.1,larger than approved,6.95,0.08
 way/1298545883,Faisal Town Phase 1 - F18,266.2,0.0,0.0,needs review,92.9,1.95,67.62,67.62,79.62
 way/1298552103,Block C,70.8,0.0,0.0,name too general,57.11,0.08,16.98,16.98,30.39
 way/1298722691,Supreme Court Housing Society,92.5,0.621,112.4,approved,91.31,0.23,1.25,1.36,1.55
-way/1300534964,F17 T & T Society,41.3,0.782,0.0,needs review,6.59,0.78,5.68,5.68,5.69
-way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,0.897,0.0,needs review,11.88,0.78,5.82,5.82,8.21
+way/1300534964,F17 T & T Society,41.3,0.782,60.4,approved,6.59,0.78,5.68,5.68,5.69
+way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,0.897,0.0,no match on the lists,11.88,0.78,5.82,5.82,8.21
 way/1300539020,Murree Hamlets,6.5,0.0,0.0,no match on the lists,2.9,0.0,0.06,0.06,0.08
 way/1300546963,Sky Gardens FGEHA,12.9,1.0,0.0,no match on the lists,9.46,0.0,7.47,7.47,7.47
 way/1305920279,ZTBL Officers' Colony,2.9,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
@@ -345,18 +345,18 @@ way/1460467240,Askari Towers,4.2,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0
 way/1460468995,Askari Towers 2,4.5,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/1487279953,Al zafar Residency,1.9,1.0,0.0,no match on the lists,1.85,0.17,1.37,1.37,1.84
 way/1494694203,Bahria Hamlets,94.8,0.0,0.0,no match on the lists,90.37,2.88,44.93,45.09,56.19
-way/1494694210,Awami Villas 5,2.0,0.0,0.0,needs review,2.02,1.47,2.02,2.02,2.02
+way/1494694210,Awami Villas 5,2.0,0.0,0.0,no match on the lists,2.02,1.47,2.02,2.02,2.02
 way/1494960080,Lakeview Block,12.1,0.029,0.0,no match on the lists,0.1,0.01,0.1,0.1,0.1
 way/1494960082,Overseas Sector 1,15.3,1.0,0.0,name too general,8.84,2.4,8.84,8.84,8.84
 way/1494960083,Overseas Sector 4,8.4,0.0,0.0,name too general,8.4,2.53,8.4,8.4,8.4
-way/1495364723,Sector E Safari Homes,8.1,1.0,0.0,no match on the lists,4.18,4.18,4.18,4.18,4.18
+way/1495364723,Sector E Safari Homes,8.1,1.0,0.0,illegal,4.18,4.18,4.18,4.18,4.18
 way/1495364725,Sector A Safari Homes,3.0,0.001,0.0,illegal,1.56,1.56,1.56,1.56,1.56
 way/1495772394,Sector B Safari Homes,14.9,0.001,0.0,illegal,4.18,4.07,4.18,4.18,4.18
 way/1495772399,Sector C-Extension Safari Homes,1.3,0.0,0.0,illegal,0.0,0.0,0.0,0.0,0.0
 way/1495773685,Safari Valley Umar Block,57.7,0.0,313.6,approved,13.38,5.67,13.38,13.38,13.38
 way/1497602099,Safari Villas 2,15.4,1.0,15.7,lists disagree,0.0,0.0,0.0,0.0,0.0
-way/1521210833,MPCHS Block-E,158.0,0.0,0.0,needs review,157.96,17.62,147.27,147.44,157.78
-way/1521240525,MPCHS Block-C,138.8,0.0,0.0,needs review,107.81,31.5,106.54,106.54,106.65
+way/1521210833,MPCHS Block-E,158.0,0.0,0.0,no match on the lists,157.96,17.62,147.27,147.44,157.78
+way/1521240525,MPCHS Block-C,138.8,0.0,0.0,no match on the lists,107.81,31.5,106.54,106.54,106.65
 way/1521334272,Sector A,90.5,1.0,0.0,name too general,2.15,0.02,0.91,0.95,1.5
 way/1527887798,Sector P,15.2,1.0,0.0,name too general,15.25,0.0,0.0,0.0,0.0
 way/1534265768,DHA Margalla Enclave,261.6,1.0,0.0,no match on the lists,256.59,0.02,1.76,3.45,1.91
