@@ -1,0 +1,25 @@
+# Which OpenStreetMap areas count as outlines, and which roads count as the main roads.
+# Geofabrik Pakistan extract; date and checksum in data/sources.csv.
+
+outlines:            # closed areas with a name (name:en first, then name)
+  any_of:            # any one of these tags is enough
+    landuse: [residential, construction, greenfield]
+    residential: ["*"]
+    place: [neighbourhood, suburb, quarter, locality, plot, village, hamlet]
+    admin_level: ["8"]
+  # or: the name contains one of these words and the area has none of the tags in not_tagged
+  or_name_contains: [housing, society, scheme, town, enclave, residencia, city, garden, valley, villa, phase]
+  not_tagged: [natural, leisure, landuse, amenity, shop, building, highway, office, tourism, waterway, railway, aeroway,
+               admin_level, military, power, man_made, historic, craft, healthcare, club]
+  min_hectares: 1
+  # settlements that grew without a plan of their own; only checked against the lists if the name has a scheme word
+  village_places: [village, hamlet]
+  # single homes, and labels that are a mapper's comment rather than the name of a place
+  drop_name_pattern: "\\bhouse\\b|illegal|encroachment|boundaries|remodeling|corporation|machinery|graveyard|hostel|\\bmall\\b"
+
+roads:               # highway=motorway/trunk/primary/secondary ways whose name (name:en first) or ref matches
+  Srinagar Highway: {name: "srinagar highway|kashmir highway", not_ref: "^N-?75$"}   # not the Murree road beyond the city
+  GT Road: {name: "grand trunk|\\bg\\.? ?t\\.? road", ref: "^N-?5$"}
+  Islamabad Expressway: {name: "^islamabad expressway"}
+  Motorway M-2: {name: "m-?2 motorway", ref: "^M-?2$"}
+  New airport road: {name: "^airport (avenue|way)$"}   # the two roads joining the 2018 airport to the motorway and GT Road

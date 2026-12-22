@@ -1,0 +1,22 @@
+file,url,downloaded,bytes,sha256
+PAK_ADM3.geojson,https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3.geojson,2026-12-22,9182330,ec6ff1aeeea79b035a81277d728408936dbe9d4b8caca12cf866379f083a8b0e
+ghsl_2000.tif,https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/100m/2000/GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100_V1_0.tif,2026-12-22,563921,31f5b55b82c97373f868481f1e6b1e0c6307de05985031991542473a0ab50602
+ghsl_2005.tif,https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/100m/2005/GHS_BUILT_S_E2005_GLOBE_R2023A_54009_100_V1_0.tif,2026-12-22,652975,21647c1ab5871a49bff9aa785d2b9efa673e78aea2cdb2af1954d954d0b6e5db
+ghsl_2010.tif,https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/100m/2010/GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0.tif,2026-12-22,734791,edb9ce7297285ae3f5d6df9fefeb0356405cde37691996acf986de3911dd3daf
+ghsl_2015.tif,https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/100m/2015/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100_V1_0.tif,2026-12-22,851011,d8111b849211c72b95060b076831bb08482179a63e37b453563198c5461dc4fb
+ghsl_2020.tif,https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/100m/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0.tif,2026-12-22,933589,33b4f164c9096de8c5c1d42403df553fd6375948ae728f7804a0e109d661ebda
+io_2017.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20170101-20180101.tif,2026-12-22,3719563,6bdbb611de3259820b047c58e2e8350ded9b99ebcd85afbc76e23a66ca0aa3c0
+io_2018.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20180101-20190101.tif,2026-12-22,3194244,b230ac50df3a75c53f50d1dbb523f33fb56f50b79228b5e873b28d718f8464a7
+io_2019.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20190101-20200101.tif,2026-12-22,3305232,bf75d1adde43374ffe0b6c8ca9174095c7682d44327ba37f843c4203b5938226
+io_2020.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20200101-20210101.tif,2026-12-22,3204640,6d9ff84637dd00e8242113eabd1fb163a7c68b1ee86cf691e91e7afd685b478e
+io_2021.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20210101-20220101.tif,2026-12-22,3259563,e99a7dacc773948593a53db5a30466c16a58c9e1a03a2b21693c553ed054e416
+io_2022.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20220101-20230101.tif,2026-12-22,3562253,27a4e84f2d558fcad76c3123932d68b2776af8d1abc7f2fda091ab1da076ae26
+io_2023.tif,https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/43S_20230101-20240101.tif,2026-12-22,3414496,38229545fc372fc52c9b303f573c10475b047cb2bda4e65c6ef7246c13985b08
+official/cda_housing-schemes.html,https://www.cda.gov.pk/public/housing-schemes,2026-12-22,174204,575b71eb03d2c6eb7e431d579f155c2ca5689badff0fb86cd9ef66f96935dee0
+official/cda_illegal-housing-schemes.html,https://www.cda.gov.pk/public/illegal-housing-schemes,2026-12-22,89948,f38065d30b4cdac1bf42688cd0796c93c3debb6e3f43efa3a62fd697db6202e9
+official/rda_approved.json,https://rda.gop.pk/backend/api/societies/approved,2026-12-22,51135,2006b3005f9d6ee520cd4e25d9595f4f2b238154769e386a24b1222d650ae938
+official/rda_illegal.json,https://rda.gop.pk/backend/api/societies/illegal,2026-12-22,242538,ff15de4ee6f75fb1b75193e53732db50f304758f4a3816de61fe3be17098406c
+official/rda_unapproved.json,https://rda.gop.pk/backend/api/societies/unapproved,2026-12-22,96,3b786e795a1ca841635e202015d0994dccc5b8e82130615e46e712655694ef6d
+pakistan-latest.osm.pbf,https://download.geofabrik.de/asia/pakistan-latest.osm.pbf,2026-12-22,159067686,2cebdf8a93e78ed6d9f9a3938a9350b1ab5dbeea327aed157899ff31d1e3c828
+worldcover_2020.tif,https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v100/2020/map/ESA_WorldCover_10m_2020_v100_N33E072_Map.tif https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v100/2020/map/ESA_WorldCover_10m_2020_v100_N30E072_Map.tif,2026-12-22,11863715,291d89fd1a416d3489fe0645238fc32540d5bbf2150599f696ee8a47b3c016cb
+worldcover_2021.tif,https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N33E072_Map.tif https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E072_Map.tif,2026-12-22,11165410,3166ff41f668ab3edff5cdb75fbe7935f3ec1babbbb3fcbfb254d470828ee130

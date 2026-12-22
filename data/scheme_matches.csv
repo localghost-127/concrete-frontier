@@ -1,0 +1,808 @@
+osm_id,osm_name,hectares,list,official_name,official_status,note,score,in_authority_area,result
+way/154263101,Tarramri,61.1,CDA registered,,,,47.6,True,no match
+way/154263101,Tarramri,61.1,CDA illegal,,,,53.3,True,no match
+way/154263101,Tarramri,61.1,RDA approved,,,,47.1,False,no match
+way/154263101,Tarramri,61.1,RDA illegal,,,,57.1,False,no match
+way/154263123,Tarlai Kalan,99.1,CDA registered,,,,59.3,True,no match
+way/154263123,Tarlai Kalan,99.1,CDA illegal,,,,52.2,True,no match
+way/154263123,Tarlai Kalan,99.1,RDA approved,,,,51.9,False,no match
+way/154263123,Tarlai Kalan,99.1,RDA illegal,,,,57.1,False,no match
+way/154264317,Farash,166.2,CDA registered,,,,54.5,True,no match
+way/154264317,Farash,166.2,CDA illegal,,,,58.8,True,no match
+way/154264317,Farash,166.2,RDA approved,,,,50.0,False,no match
+way/154264317,Farash,166.2,RDA illegal,,,,66.7,False,no match
+way/154265091,Alipur,254.1,CDA registered,,,,38.1,True,no match
+way/154265091,Alipur,254.1,CDA illegal,,,,42.9,True,no match
+way/154265091,Alipur,254.1,RDA approved,,,,42.1,False,no match
+way/154265091,Alipur,254.1,RDA illegal,,,,61.5,False,no match
+way/154265092,Khadrepar,43.9,CDA registered,,,,47.6,True,no match
+way/154265092,Khadrepar,43.9,CDA illegal,,,,50.0,True,no match
+way/154265092,Khadrepar,43.9,RDA approved,,,,50.0,False,no match
+way/154265092,Khadrepar,43.9,RDA illegal,,,,50.0,False,no match
+way/208869289,Blue Area,25.6,CDA registered,,,,60.0,True,no match
+way/208869289,Blue Area,25.6,CDA illegal,,,,50.0,True,no match
+way/208869289,Blue Area,25.6,RDA approved,,,,57.1,False,no match
+way/208869289,Blue Area,25.6,RDA illegal,,,,60.0,False,no match
+way/230027304,Rabia Banglows,2.1,CDA registered,,,,62.1,False,no match
+way/230027304,Rabia Banglows,2.1,CDA illegal,,,,48.3,False,no match
+way/230027304,Rabia Banglows,2.1,RDA approved,Rabia Bangalows,approved,town planning approved over 52.20 kanal (transfer & mortgage deed is pending),96.6,True,accepted
+way/230027304,Rabia Banglows,2.1,RDA illegal,,,,57.1,True,no match
+way/230099291,Morgah,251.0,CDA illegal,,,,50.0,False,no match
+way/230099291,Morgah,251.0,RDA approved,,,,38.5,True,no match
+way/230099291,Morgah,251.0,RDA illegal,Morgah Hills (Land Sub Division),illegal,,80.0,True,needs review
+way/230172018,Nazir Apartments,2.0,CDA registered,,,,50.0,False,no match
+way/230172018,Nazir Apartments,2.0,CDA illegal,,,,51.9,False,no match
+way/230172018,Nazir Apartments,2.0,RDA approved,,,,48.0,True,no match
+way/230172018,Nazir Apartments,2.0,RDA illegal,,,,60.0,True,no match
+way/230432964,Garden Villas,12.4,CDA registered,,,,66.7,False,no match
+way/230432964,Garden Villas,12.4,CDA illegal,,,,75.0,False,no match
+way/230432964,Garden Villas,12.4,RDA approved,Garden Villas,approved,town planning approved over 1342.50 kanal (merged in dha),100.0,True,accepted
+way/230432964,Garden Villas,12.4,RDA illegal,,,,76.9,True,no match
+way/230629092,AL-HARAM CITY,219.3,CDA registered,,,,74.1,False,no match
+way/230629092,AL-HARAM CITY,219.3,CDA illegal,,,,62.5,False,no match
+way/230629092,AL-HARAM CITY,219.3,RDA approved,Al Haram City Phase 1,approved,lop approved,89.0,True,needs review
+way/230629092,AL-HARAM CITY,219.3,RDA illegal,Al Haram City (Phase-II),illegal,,89.0,True,needs review
+way/231879280,Askari 2,10.2,CDA registered,,,,50.0,False,no match
+way/231879280,Askari 2,10.2,CDA illegal,,,,47.6,False,no match
+way/231879280,Askari 2,10.2,RDA approved,,,,58.3,True,no match
+way/231879280,Askari 2,10.2,RDA illegal,,,,58.8,True,no match
+way/232004935,Judicial Complex,4.2,CDA registered,,,,43.8,False,no match
+way/232004935,Judicial Complex,4.2,CDA illegal,,,,46.2,False,no match
+way/232004935,Judicial Complex,4.2,RDA approved,,,,76.5,True,no match
+way/232004935,Judicial Complex,4.2,RDA illegal,,,,50.0,True,no match
+way/233694456,Sihal,55.1,CDA registered,,,,32.0,False,no match
+way/233694456,Sihal,55.1,CDA illegal,,,,58.8,False,no match
+way/233694456,Sihal,55.1,RDA approved,,,,60.0,True,no match
+way/233694456,Sihal,55.1,RDA illegal,,,,66.7,True,no match
+way/233694457,Chakri,56.0,CDA registered,,,,42.1,False,no match
+way/233694457,Chakri,56.0,CDA illegal,,,,46.2,False,no match
+way/233694457,Chakri,56.0,RDA approved,,,,47.1,True,no match
+way/233694457,Chakri,56.0,RDA illegal,,,,50.0,True,no match
+way/254851420,Gulshanabad,20.7,CDA registered,,,,76.9,False,no match
+way/254851420,Gulshanabad,20.7,CDA illegal,,,,51.6,False,no match
+way/254851420,Gulshanabad,20.7,RDA approved,,,,53.3,True,no match
+way/254851420,Gulshanabad,20.7,RDA illegal,,,,72.0,True,no match
+way/255872308,Jan Colony,5.5,CDA registered,,,,61.5,False,no match
+way/255872308,Jan Colony,5.5,CDA illegal,,,,70.0,False,no match
+way/255872308,Jan Colony,5.5,RDA approved,,,,69.6,True,no match
+way/255872308,Jan Colony,5.5,RDA illegal,,,,78.3,True,no match
+way/255874259,Palm City,12.8,CDA registered,,,,63.6,False,no match
+way/255874259,Palm City,12.8,CDA illegal,,,,73.7,False,no match
+way/255874259,Palm City,12.8,RDA approved,,,,70.6,True,no match
+way/255874259,Palm City,12.8,RDA illegal,Palm City,illegal,,100.0,True,accepted
+way/263791127,Arsalan Town,41.2,CDA registered,,,,64.0,True,no match
+way/263791127,Arsalan Town,41.2,CDA illegal,"Arslan Town, Lehtrar Road",illegal,,95.7,True,accepted
+way/263791127,Arsalan Town,41.2,RDA approved,,,,72.0,False,no match
+way/263791127,Arsalan Town,41.2,RDA illegal,,,,78.3,False,no match
+way/263791491,Thanda Paani,37.2,CDA registered,,,,51.9,True,no match
+way/263791491,Thanda Paani,37.2,CDA illegal,,,,55.0,True,no match
+way/263791491,Thanda Paani,37.2,RDA approved,,,,48.0,False,no match
+way/263791491,Thanda Paani,37.2,RDA illegal,,,,56.0,False,no match
+way/263828428,Panjgaran,22.3,CDA registered,,,,53.3,True,no match
+way/263828428,Panjgaran,22.3,CDA illegal,,,,52.2,True,no match
+way/263828428,Panjgaran,22.3,RDA approved,,,,50.0,False,no match
+way/263828428,Panjgaran,22.3,RDA illegal,,,,58.8,False,no match
+way/263828685,Pothohar Complex,5.7,CDA registered,,,,46.2,True,no match
+way/263828685,Pothohar Complex,5.7,CDA illegal,,,,53.3,True,no match
+way/263828685,Pothohar Complex,5.7,RDA approved,,,,48.3,False,no match
+way/263828685,Pothohar Complex,5.7,RDA illegal,,,,51.6,False,no match
+way/263921788,Gulberg Town,15.0,CDA registered,Gulberg Greens Farm Housing Scheme,approved,LOP: Approved; NOC: Issued; 3862 Kanal,80.0,True,needs review
+way/263921788,Gulberg Town,15.0,CDA illegal,Gulberg Town (1&2) Lehtrar Road,illegal,,80.0,True,needs review
+way/263921788,Gulberg Town,15.0,RDA approved,,,,63.6,False,no match
+way/263921788,Gulberg Town,15.0,RDA illegal,Gulberg Town,illegal,,100.0,False,needs review
+way/263921814,Tamma,27.8,CDA registered,,,,40.0,True,no match
+way/263921814,Tamma,27.8,CDA illegal,,,,53.3,True,no match
+way/263921814,Tamma,27.8,RDA approved,,,,50.0,False,no match
+way/263921846,Farash Town,66.8,CDA registered,,,,66.7,True,no match
+way/263921846,Farash Town,66.8,CDA illegal,"University Enclave Lehtrar Road, Farash Town",illegal,,80.0,True,needs review
+way/263921846,Farash Town,66.8,RDA approved,,,,72.7,False,no match
+way/263921860,Debtian,28.6,CDA registered,,,,47.1,True,no match
+way/263921860,Debtian,28.6,CDA illegal,,,,47.6,True,no match
+way/263921860,Debtian,28.6,RDA approved,,,,50.0,False,no match
+way/263921860,Debtian,28.6,RDA illegal,,,,55.6,False,no match
+way/263921868,Bangial,50.2,CDA registered,,,,45.5,True,no match
+way/263921868,Bangial,50.2,CDA illegal,,,,54.5,True,no match
+way/263921868,Bangial,50.2,RDA approved,,,,54.5,False,no match
+way/263921868,Bangial,50.2,RDA illegal,,,,61.5,False,no match
+way/263921870,Channol,71.9,CDA registered,,,,45.5,True,no match
+way/263921870,Channol,71.9,CDA illegal,,,,52.6,True,no match
+way/263921870,Channol,71.9,RDA approved,,,,61.5,False,no match
+way/263921870,Channol,71.9,RDA illegal,,,,57.1,False,no match
+way/263921871,Kirpa,90.0,CDA registered,,,,40.0,True,no match
+way/263921871,Kirpa,90.0,CDA illegal,,,,40.0,True,no match
+way/263921871,Kirpa,90.0,RDA approved,,,,47.1,False,no match
+way/263921871,Kirpa,90.0,RDA illegal,,,,62.5,False,no match
+way/263921912,Bhambar Tarar,70.1,CDA registered,,,,45.2,True,no match
+way/263921912,Bhambar Tarar,70.1,CDA illegal,,,,58.3,True,no match
+way/263921912,Bhambar Tarar,70.1,RDA approved,,,,53.8,False,no match
+way/263921912,Bhambar Tarar,70.1,RDA illegal,,,,53.8,False,no match
+way/263921929,Pind Malkan,40.4,CDA registered,,,,51.9,True,no match
+way/263921929,Pind Malkan,40.4,CDA illegal,,,,63.6,True,no match
+way/263921929,Pind Malkan,40.4,RDA approved,,,,50.0,False,no match
+way/263921929,Pind Malkan,40.4,RDA illegal,,,,63.2,False,no match
+way/263922399,NIH Colony,29.8,CDA registered,,,,53.8,True,no match
+way/263922399,NIH Colony,29.8,CDA illegal,,,,70.0,True,no match
+way/263922399,NIH Colony,29.8,RDA approved,,,,69.6,False,no match
+way/263922399,NIH Colony,29.8,RDA illegal,,,,72.7,False,no match
+way/263922409,Rawal Town,33.7,CDA registered,,,,66.7,True,no match
+way/263922409,Rawal Town,33.7,CDA illegal,Koral Town,illegal,,80.0,True,needs review
+way/263922409,Rawal Town,33.7,RDA approved,,,,64.0,False,no match
+way/285941049,Nauthe Kalial,5.0,CDA registered,,,,57.1,False,no match
+way/285941049,Nauthe Kalial,5.0,CDA illegal,,,,51.9,False,no match
+way/285941049,Nauthe Kalial,5.0,RDA approved,,,,48.0,True,no match
+way/285941049,Nauthe Kalial,5.0,RDA illegal,,,,55.2,True,no match
+way/302016546,Pind noshehri,5.3,CDA registered,,,,41.4,False,no match
+way/302016546,Pind noshehri,5.3,CDA illegal,,,,50.0,False,no match
+way/302016546,Pind noshehri,5.3,RDA approved,,,,48.0,True,no match
+way/302016546,Pind noshehri,5.3,RDA illegal,,,,56.0,True,no match
+way/345835143,"Pines Valley, Mallot Sattian",176.9,CDA registered,,,,49.1,False,no match
+way/345835143,"Pines Valley, Mallot Sattian",176.9,CDA illegal,,,,60.9,False,no match
+way/345835143,"Pines Valley, Mallot Sattian",176.9,RDA approved,,,,50.0,True,no match
+way/345835143,"Pines Valley, Mallot Sattian",176.9,RDA illegal,,,,60.5,True,no match
+way/365469332,Ayub Colony,9.2,CDA registered,,,,45.5,False,no match
+way/365469332,Ayub Colony,9.2,CDA illegal,,,,57.1,False,no match
+way/365469332,Ayub Colony,9.2,RDA approved,,,,50.0,True,no match
+way/365469332,Ayub Colony,9.2,RDA illegal,,,,66.7,True,no match
+way/374254985,CDA Colony,3.9,CDA registered,,,,47.6,True,no match
+way/374254985,CDA Colony,3.9,CDA illegal,,,,60.0,True,no match
+way/374254985,CDA Colony,3.9,RDA approved,,,,52.2,False,no match
+way/374254985,CDA Colony,3.9,RDA illegal,,,,69.6,False,no match
+way/396565497,"B - Block, New City, Phase 2",9.3,CDA registered,,,,44.4,False,no match
+way/396565497,"B - Block, New City, Phase 2",9.3,CDA illegal,,,,54.1,False,no match
+way/396565497,"B - Block, New City, Phase 2",9.3,RDA approved,New City Housing Scheme (Phase-II),approved,"approved by tma hassan abdal over 1832 kanal, planning permission for 2005 kanal is under process in rda",80.0,True,needs review
+way/396565497,"B - Block, New City, Phase 2",9.3,RDA illegal,New Islamabad City,illegal,,80.0,True,needs review
+way/441166723,Awami Villas 1,4.1,CDA registered,,,,48.8,False,no match
+way/441166723,Awami Villas 1,4.1,CDA illegal,,,,66.7,False,no match
+way/441166723,Awami Villas 1,4.1,RDA approved,Safari Villas-I,approved,town planning approved over 562.05 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,needs review
+way/441166723,Awami Villas 1,4.1,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,needs review
+way/441166833,Sector F Safari Homes,11.3,CDA registered,,,,47.4,False,no match
+way/441166833,Sector F Safari Homes,11.3,CDA illegal,,,,52.4,False,no match
+way/441166833,Sector F Safari Homes,11.3,RDA approved,,,,50.0,True,no match
+way/441166833,Sector F Safari Homes,11.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/441169835,Awami Villas 2,6.6,CDA registered,,,,48.8,False,no match
+way/441169835,Awami Villas 2,6.6,CDA illegal,,,,66.7,False,no match
+way/441169835,Awami Villas 2,6.6,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,needs review
+way/441169835,Awami Villas 2,6.6,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,needs review
+way/441253599,Zaraj Town Housing Society,75.6,CDA registered,Zaraj Housing,approved,LOP: Approved; NOC: Issued; 1564 Kanal,80.0,True,needs review
+way/441253599,Zaraj Town Housing Society,75.6,CDA illegal,,,,76.2,True,no match
+way/441253599,Zaraj Town Housing Society,75.6,RDA approved,,,,48.0,False,no match
+way/441253599,Zaraj Town Housing Society,75.6,RDA illegal,,,,70.0,False,no match
+way/441284307,Safari Valley Abu Bakar Block,55.5,CDA registered,,,,46.4,False,no match
+way/441284307,Safari Valley Abu Bakar Block,55.5,CDA illegal,,,,60.9,False,no match
+way/441284307,Safari Valley Abu Bakar Block,55.5,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,needs review
+way/441284307,Safari Valley Abu Bakar Block,55.5,RDA illegal,,,,62.2,True,no match
+way/441285651,Khalid Block,11.5,CDA registered,,,,38.5,False,no match
+way/441285651,Khalid Block,11.5,CDA illegal,,,,45.7,False,no match
+way/441285651,Khalid Block,11.5,RDA approved,,,,44.4,True,no match
+way/441285651,Khalid Block,11.5,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/441286128,Sector C Safari Homes,8.9,CDA registered,,,,47.4,False,no match
+way/441286128,Sector C Safari Homes,8.9,CDA illegal,,,,52.4,False,no match
+way/441286128,Sector C Safari Homes,8.9,RDA approved,,,,50.0,True,no match
+way/441286128,Sector C Safari Homes,8.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/441292138,Rafi Villas,1.2,CDA registered,,,,52.2,True,no match
+way/441292138,Rafi Villas,1.2,CDA illegal,,,,75.0,True,no match
+way/441292138,Rafi Villas,1.2,RDA approved,,,,76.9,False,no match
+way/441415789,Safari Valley Ali Block,36.6,CDA registered,,,,51.4,False,no match
+way/441415789,Safari Valley Ali Block,36.6,CDA illegal,,,,70.0,False,no match
+way/441415789,Safari Valley Ali Block,36.6,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,needs review
+way/441415789,Safari Valley Ali Block,36.6,RDA illegal,,,,71.8,True,no match
+way/441423523,Safari Valley Rafi Block,49.8,CDA registered,,,,50.0,True,no match
+way/441423523,Safari Valley Rafi Block,49.8,CDA illegal,,,,63.4,True,no match
+way/441423523,Safari Valley Rafi Block,49.8,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,needs review
+way/441423523,Safari Valley Rafi Block,49.8,RDA illegal,Raffi Block Bahria Town,illegal,,80.0,True,needs review
+way/483474124,Canyon Views,73.1,CDA registered,,,,53.8,True,no match
+way/483474124,Canyon Views,73.1,CDA illegal,,,,60.0,True,no match
+way/483474124,Canyon Views,73.1,RDA approved,,,,57.1,False,no match
+way/483474124,Canyon Views,73.1,RDA illegal,,,,64.0,False,no match
+way/489454156,Qaziabad,8.0,CDA registered,,,,46.2,False,no match
+way/489454156,Qaziabad,8.0,CDA illegal,,,,45.5,False,no match
+way/489454156,Qaziabad,8.0,RDA approved,,,,66.7,True,no match
+way/489454156,Qaziabad,8.0,RDA illegal,,,,55.6,True,no match
+way/492719314,Al-Noor Block,23.1,CDA registered,,,,37.0,True,no match
+way/492719314,Al-Noor Block,23.1,CDA illegal,,,,51.9,True,no match
+way/492719314,Al-Noor Block,23.1,RDA approved,,,,42.9,False,no match
+way/492719315,Ahmad Block,25.7,CDA registered,,,,41.7,True,no match
+way/492719315,Ahmad Block,25.7,CDA illegal,,,,47.6,True,no match
+way/492719315,Ahmad Block,25.7,RDA approved,,,,41.7,False,no match
+way/492946912,Nai-Abadi Block,18.3,CDA registered,,,,42.9,True,no match
+way/492946912,Nai-Abadi Block,18.3,CDA illegal,,,,51.9,True,no match
+way/492946912,Nai-Abadi Block,18.3,RDA approved,,,,50.0,False,no match
+way/492946912,Nai-Abadi Block,18.3,RDA illegal,,,,64.0,False,no match
+way/492946923,Kot Hatyal Block,29.8,CDA registered,,,,40.0,True,no match
+way/492946923,Kot Hatyal Block,29.8,CDA illegal,,,,51.3,True,no match
+way/492946923,Kot Hatyal Block,29.8,RDA approved,,,,47.4,False,no match
+way/492946923,Kot Hatyal Block,29.8,RDA illegal,,,,57.1,False,no match
+way/492946926,Hill Block,55.5,CDA registered,,,,36.4,True,no match
+way/492946926,Hill Block,55.5,CDA illegal,,,,56.0,True,no match
+way/492946926,Hill Block,55.5,RDA approved,,,,54.5,False,no match
+way/492946926,Hill Block,55.5,RDA illegal,,,,70.0,False,no match
+way/498929191,Government Employees Cooperative Housing Society,30.1,CDA registered,Federal Government Employees Housing Foundation (FGEHF),approval incomplete,LOP: Approved; NOC: Not Issued; 3090 Kanal,80.0,True,needs review
+way/498929191,Government Employees Cooperative Housing Society,30.1,CDA illegal,,,,56.1,True,no match
+way/498929191,Government Employees Cooperative Housing Society,30.1,RDA approved,,,,75.7,False,no match
+way/498929191,Government Employees Cooperative Housing Society,30.1,RDA illegal,,,,75.7,False,no match
+way/498929202,Shahzad Town,28.2,CDA registered,,,,64.0,True,no match
+way/498929202,Shahzad Town,28.2,CDA illegal,,,,72.7,True,no match
+way/498929202,Shahzad Town,28.2,RDA approved,,,,72.0,False,no match
+way/498938189,Gulshan - E - Fatima,26.4,CDA registered,,,,58.1,False,no match
+way/498938189,Gulshan - E - Fatima,26.4,CDA illegal,,,,55.2,False,no match
+way/498938189,Gulshan - E - Fatima,26.4,RDA approved,Gulshan-e-Fatima,approved,town planning approved over 279 kanal (transfer & mortgage deed is pending),100.0,True,accepted
+way/498938189,Gulshan - E - Fatima,26.4,RDA illegal,,,,69.0,True,no match
+way/498938191,F O E C H S,69.3,CDA registered,,,,42.9,False,no match
+way/498938191,F O E C H S,69.3,CDA illegal,,,,45.5,False,no match
+way/498938191,F O E C H S,69.3,RDA approved,Foreign Office Employees Cooperative Housing Society,approved,town planning approved over 1638.50 kanal (transfer deed is submitted but mortgage deed pending),80.0,True,needs review
+way/498938191,F O E C H S,69.3,RDA illegal,Federation of Employees Cooperative Housing Society,illegal,,80.0,True,needs review
+way/498938223,Sheikhpur,11.6,CDA registered,,,,35.3,False,no match
+way/498938223,Sheikhpur,11.6,CDA illegal,,,,37.5,False,no match
+way/498938223,Sheikhpur,11.6,RDA approved,,,,42.9,True,no match
+way/498938223,Sheikhpur,11.6,RDA illegal,,,,75.0,True,no match
+way/498938224,Chakra,63.6,CDA registered,,,,54.5,False,no match
+way/498938224,Chakra,63.6,CDA illegal,,,,52.6,False,no match
+way/498938224,Chakra,63.6,RDA approved,,,,47.6,True,no match
+way/498938224,Chakra,63.6,RDA illegal,Chakra Enclave / Al-Hamad Homes,illegal,,80.0,True,needs review
+way/498938229,Dhok Kak,14.6,CDA registered,,,,34.8,False,no match
+way/498938229,Dhok Kak,14.6,CDA illegal,,,,42.1,False,no match
+way/498938229,Dhok Kak,14.6,RDA approved,,,,36.4,True,no match
+way/498938229,Dhok Kak,14.6,RDA illegal,,,,50.0,True,no match
+way/508430375,"Model Town, Humak",39.4,CDA registered,Islamabad Model Town,approval incomplete,LOP: Approved; NOC: Not Issued; 423 Kanal,80.0,True,needs review
+way/508430375,"Model Town, Humak",39.4,CDA illegal,Ali Model Town,illegal,,80.0,True,needs review
+way/508430375,"Model Town, Humak",39.4,RDA approved,,,,55.2,False,no match
+way/509074736,Aarah,2.5,CDA registered,,,,60.0,True,no match
+way/509074736,Aarah,2.5,CDA illegal,,,,50.0,True,no match
+way/509074736,Aarah,2.5,RDA approved,,,,44.4,False,no match
+way/509074736,Aarah,2.5,RDA illegal,,,,54.5,False,no match
+way/535299942,Bahria Town Phase 7,91.3,CDA registered,"Bahria Town, Phase VII",approval incomplete,LOP: Approved; NOC: Not Issued; 879.53 Kanal,100.0,True,accepted
+way/535299942,Bahria Town Phase 7,91.3,CDA illegal,,,,69.6,True,no match
+way/562144509,Bahria Enclave,1054.5,CDA registered,Bahria Enclave Phase-I Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 12543.11 Kanal,89.0,True,needs review
+way/562144509,Bahria Enclave,1054.5,CDA illegal,Babar Enclave,illegal,,81.5,True,needs review
+way/562144509,Bahria Enclave,1054.5,RDA approved,,,,62.1,False,no match
+way/566734600,Safari Valley Usman Black,108.1,CDA registered,,,,50.0,False,no match
+way/566734600,Safari Valley Usman Black,108.1,CDA illegal,,,,61.9,False,no match
+way/566734600,Safari Valley Usman Black,108.1,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,needs review
+way/566734600,Safari Valley Usman Black,108.1,RDA illegal,,,,63.4,True,no match
+way/567154489,Bahria Town Sector N,25.5,CDA registered,,,,74.3,False,no match
+way/567154489,Bahria Town Sector N,25.5,CDA illegal,,,,59.1,False,no match
+way/567154489,Bahria Town Sector N,25.5,RDA approved,,,,66.7,True,no match
+way/567154489,Bahria Town Sector N,25.5,RDA illegal,Bahria Town,illegal,,80.0,True,needs review
+way/567157595,Bahria Town Awais Block,7.6,CDA registered,,,,68.4,False,no match
+way/567157595,Bahria Town Awais Block,7.6,CDA illegal,,,,56.4,False,no match
+way/567157595,Bahria Town Awais Block,7.6,RDA approved,,,,66.7,True,no match
+way/567157595,Bahria Town Awais Block,7.6,RDA illegal,Bahria Town,illegal,,80.0,True,needs review
+way/567157925,Bahria Town Club City,29.6,CDA registered,,,,66.7,False,no match
+way/567157925,Bahria Town Club City,29.6,CDA illegal,,,,61.2,False,no match
+way/567157925,Bahria Town Club City,29.6,RDA approved,,,,64.7,True,no match
+way/567157925,Bahria Town Club City,29.6,RDA illegal,Bahria Town,illegal,,80.0,True,needs review
+way/567159496,Bahria Town Sector E,78.0,CDA illegal,,,,63.4,False,no match
+way/567159496,Bahria Town Sector E,78.0,RDA approved,,,,66.7,True,no match
+way/567159496,Bahria Town Sector E,78.0,RDA illegal,Bahria Town,illegal,,80.0,True,needs review
+way/570190470,SHEKIH,8.3,CDA registered,,,,42.9,True,no match
+way/570190470,SHEKIH,8.3,CDA illegal,,,,44.4,True,no match
+way/570190470,SHEKIH,8.3,RDA approved,,,,54.5,False,no match
+way/570190470,SHEKIH,8.3,RDA illegal,,,,46.2,False,no match
+relation/8210740,Shalley Valley,117.5,CDA registered,,,,69.2,False,no match
+relation/8210740,Shalley Valley,117.5,CDA illegal,,,,72.0,False,no match
+relation/8210740,Shalley Valley,117.5,RDA approved,,,,66.7,True,no match
+relation/8210740,Shalley Valley,117.5,RDA illegal,,,,74.1,True,no match
+relation/8210748,Afshan Colony,52.5,CDA registered,,,,50.0,False,no match
+relation/8210748,Afshan Colony,52.5,CDA illegal,,,,58.3,False,no match
+relation/8210748,Afshan Colony,52.5,RDA approved,,,,59.3,True,no match
+relation/8210748,Afshan Colony,52.5,RDA illegal,,,,69.2,True,no match
+relation/8210214,New Awan Town,153.0,CDA registered,,,,64.3,False,no match
+relation/8210214,New Awan Town,153.0,CDA illegal,,,,69.6,False,no match
+relation/8210214,New Awan Town,153.0,RDA approved,,,,64.3,True,no match
+relation/8210214,New Awan Town,153.0,RDA illegal,,,,69.6,True,no match
+relation/8210737,Westridge,487.1,CDA registered,,,,47.1,False,no match
+relation/8210737,Westridge,487.1,CDA illegal,,,,47.1,False,no match
+relation/8210737,Westridge,487.1,RDA approved,Eastridge Housing Scheme,approved,town planning approved over 391.59 kanal (transfer & mortgage deed is pending),88.9,True,needs review
+relation/8210737,Westridge,487.1,RDA illegal,,,,47.6,True,no match
+way/584972976,Narali Jabbiar,51.1,CDA registered,,,,48.3,False,no match
+way/584972976,Narali Jabbiar,51.1,CDA illegal,,,,51.9,False,no match
+way/584972976,Narali Jabbiar,51.1,RDA approved,,,,55.2,True,no match
+way/584972976,Narali Jabbiar,51.1,RDA illegal,,,,53.8,True,no match
+relation/8210751,Saddar,423.9,CDA registered,,,,36.4,False,no match
+relation/8210751,Saddar,423.9,CDA illegal,,,,47.1,False,no match
+relation/8210751,Saddar,423.9,RDA approved,,,,42.1,True,no match
+relation/8210751,Saddar,423.9,RDA illegal,,,,61.5,True,no match
+way/595924126,Saudi Residence,1.3,CDA registered,,,,56.2,True,no match
+way/595924126,Saudi Residence,1.3,CDA illegal,,,,61.5,True,no match
+way/595924126,Saudi Residence,1.3,RDA approved,,,,69.0,False,no match
+way/595924126,Saudi Residence,1.3,RDA illegal,,,,69.0,False,no match
+way/595938747,French Club,1.7,CDA registered,,,,46.2,True,no match
+way/595938747,French Club,1.7,CDA illegal,,,,52.2,True,no match
+way/595938747,French Club,1.7,RDA approved,,,,70.6,False,no match
+way/595938747,French Club,1.7,RDA illegal,,,,56.0,False,no match
+way/595938765,Muslim Colony,35.9,CDA registered,,,,55.2,True,no match
+way/595938765,Muslim Colony,35.9,CDA illegal,,,,60.9,True,no match
+way/595938765,Muslim Colony,35.9,RDA approved,,,,53.8,False,no match
+way/595938765,Muslim Colony,35.9,RDA illegal,,,,64.0,False,no match
+way/595938846,Diplomatic Enclave,313.5,CDA registered,,,,60.6,True,no match
+way/595938846,Diplomatic Enclave,313.5,CDA illegal,,,,66.7,True,no match
+way/595938846,Diplomatic Enclave,313.5,RDA approved,,,,54.5,False,no match
+way/595938846,Diplomatic Enclave,313.5,RDA illegal,,,,62.5,False,no match
+way/619698946,DHA Phase 2,774.9,CDA registered,,,,46.2,True,no match
+way/619698946,DHA Phase 2,774.9,CDA illegal,,,,40.0,True,no match
+way/619698946,DHA Phase 2,774.9,RDA approved,,,,40.0,False,no match
+way/619698946,DHA Phase 2,774.9,RDA illegal,,,,50.0,False,no match
+way/687210474,Railway Class 4 Flats,7.2,CDA registered,,,,50.0,True,no match
+way/687210474,Railway Class 4 Flats,7.2,CDA illegal,,,,53.7,True,no match
+way/687210474,Railway Class 4 Flats,7.2,RDA approved,,,,54.2,False,no match
+way/687210474,Railway Class 4 Flats,7.2,RDA illegal,,,,51.1,False,no match
+way/697633885,Mirador 1,4.9,CDA registered,,,,47.1,True,no match
+way/697633885,Mirador 1,4.9,CDA illegal,,,,51.9,True,no match
+way/697633885,Mirador 1,4.9,RDA approved,,,,45.5,False,no match
+way/697633885,Mirador 1,4.9,RDA illegal,,,,50.0,False,no match
+way/697633886,Mirador 3,5.5,CDA registered,,,,40.0,True,no match
+way/697633886,Mirador 3,5.5,CDA illegal,,,,48.3,True,no match
+way/697633886,Mirador 3,5.5,RDA approved,,,,38.1,False,no match
+way/697633886,Mirador 3,5.5,RDA illegal,,,,50.0,False,no match
+way/698153794,Mirador 7,5.4,CDA registered,,,,45.5,True,no match
+way/698153794,Mirador 7,5.4,CDA illegal,,,,51.9,True,no match
+way/698153794,Mirador 7,5.4,RDA approved,,,,38.1,False,no match
+way/698153794,Mirador 7,5.4,RDA illegal,,,,50.0,False,no match
+way/698153795,Mirador 5,5.6,CDA registered,,,,40.0,True,no match
+way/698153795,Mirador 5,5.6,CDA illegal,,,,48.3,True,no match
+way/698153795,Mirador 5,5.6,RDA approved,,,,38.1,False,no match
+way/698153795,Mirador 5,5.6,RDA illegal,,,,50.0,False,no match
+way/702048529,DHA Homes,224.8,CDA registered,,,,40.0,False,no match
+way/702048529,DHA Homes,224.8,CDA illegal,,,,69.6,False,no match
+way/702048529,DHA Homes,224.8,RDA approved,,,,44.4,True,no match
+way/702048529,DHA Homes,224.8,RDA illegal,Adan homes (land sub-division),illegal,,84.2,True,needs review
+way/707249005,Bheka Saiyadaan,11.7,CDA registered,,,,54.5,True,no match
+way/707249005,Bheka Saiyadaan,11.7,CDA illegal,,,,61.1,True,no match
+way/707249005,Bheka Saiyadaan,11.7,RDA approved,,,,47.1,False,no match
+way/707249005,Bheka Saiyadaan,11.7,RDA illegal,,,,53.8,False,no match
+way/717832505,Askari 14,59.3,CDA registered,,,,47.1,False,no match
+way/717832505,Askari 14,59.3,CDA illegal,,,,50.0,False,no match
+way/717832505,Askari 14,59.3,RDA approved,,,,50.0,True,no match
+way/717832505,Askari 14,59.3,RDA illegal,,,,55.6,True,no match
+way/723030352,Old Saddar,22.8,CDA registered,,,,40.0,False,no match
+way/723030352,Old Saddar,22.8,CDA illegal,,,,52.2,False,no match
+way/723030352,Old Saddar,22.8,RDA approved,,,,46.2,True,no match
+way/723030352,Old Saddar,22.8,RDA illegal,,,,55.6,True,no match
+way/767798743,Dairy Farm,1.5,CDA registered,,,,50.0,False,no match
+way/767798743,Dairy Farm,1.5,CDA illegal,,,,76.2,False,no match
+way/767798743,Dairy Farm,1.5,RDA approved,,,,63.6,True,no match
+way/767798743,Dairy Farm,1.5,RDA illegal,,,,73.7,True,no match
+way/775453402,Bahria Intellectual Village,112.7,CDA registered,,,,55.8,True,no match
+way/775453402,Bahria Intellectual Village,112.7,CDA illegal,,,,57.1,True,no match
+way/775453402,Bahria Intellectual Village,112.7,RDA approved,,,,47.6,False,no match
+way/775453402,Bahria Intellectual Village,112.7,RDA illegal,,,,61.9,False,no match
+way/775459801,Bamble,15.6,CDA registered,,,,36.4,True,no match
+way/775459801,Bamble,15.6,CDA illegal,,,,52.6,True,no match
+way/775459801,Bamble,15.6,RDA approved,,,,44.4,False,no match
+way/775459801,Bamble,15.6,RDA illegal,,,,54.5,False,no match
+way/775459802,Kanyat,25.4,CDA registered,,,,42.1,True,no match
+way/775459802,Kanyat,25.4,CDA illegal,,,,50.0,True,no match
+way/775459802,Kanyat,25.4,RDA approved,,,,40.0,False,no match
+way/775459802,Kanyat,25.4,RDA illegal,,,,55.6,False,no match
+way/775459804,Mora Kalu,26.4,CDA registered,,,,58.3,True,no match
+way/775459804,Mora Kalu,26.4,CDA illegal,,,,52.6,True,no match
+way/775459804,Mora Kalu,26.4,RDA approved,,,,45.5,False,no match
+way/775459804,Mora Kalu,26.4,RDA illegal,,,,66.7,False,no match
+way/780222413,PHA Apartments,3.4,CDA registered,,,,48.3,True,no match
+way/780222413,PHA Apartments,3.4,CDA illegal,,,,56.0,True,no match
+way/780222413,PHA Apartments,3.4,RDA approved,,,,44.4,False,no match
+way/780222413,PHA Apartments,3.4,RDA illegal,,,,68.4,False,no match
+way/782451004,DHA Phase III,49.8,CDA registered,,,,36.4,False,no match
+way/782451004,DHA Phase III,49.8,CDA illegal,,,,42.1,False,no match
+way/782451004,DHA Phase III,49.8,RDA approved,,,,40.0,True,no match
+way/782451004,DHA Phase III,49.8,RDA illegal,,,,46.2,True,no match
+way/788653007,Police Lines,20.4,CDA registered,,,,47.4,False,no match
+way/788653007,Police Lines,20.4,CDA illegal,,,,48.0,False,no match
+way/788653007,Police Lines,20.4,RDA approved,,,,50.0,True,no match
+way/788653007,Police Lines,20.4,RDA illegal,,,,50.0,True,no match
+way/810454626,Railway Divisional Headquarters,2.2,CDA registered,,,,42.1,False,no match
+way/810454626,Railway Divisional Headquarters,2.2,CDA illegal,,,,47.6,False,no match
+way/810454626,Railway Divisional Headquarters,2.2,RDA approved,,,,57.1,True,no match
+way/810454626,Railway Divisional Headquarters,2.2,RDA illegal,,,,61.0,True,no match
+way/820412514,MPCHS Block-A,91.7,CDA registered,,,,51.9,True,no match
+way/820412514,MPCHS Block-A,91.7,CDA illegal,,,,49.1,True,no match
+way/820412514,MPCHS Block-A,91.7,RDA approved,,,,42.9,True,no match
+way/820412514,MPCHS Block-A,91.7,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,needs review
+way/820414071,MPCHS Block-B,144.8,CDA registered,,,,48.1,True,no match
+way/820414071,MPCHS Block-B,144.8,CDA illegal,,,,47.3,True,no match
+way/820414071,MPCHS Block-B,144.8,RDA approved,,,,41.8,True,no match
+way/820414071,MPCHS Block-B,144.8,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,needs review
+way/829977927,Dhok Gangal Awan,14.8,CDA registered,,,,51.6,False,no match
+way/829977927,Dhok Gangal Awan,14.8,CDA illegal,,,,46.5,False,no match
+way/829977927,Dhok Gangal Awan,14.8,RDA approved,,,,48.0,True,no match
+way/829977927,Dhok Gangal Awan,14.8,RDA illegal,,,,52.9,True,no match
+way/829980144,Dhok Sood Gangal Awan,46.1,CDA registered,,,,44.4,False,no match
+way/829980144,Dhok Sood Gangal Awan,46.1,CDA illegal,,,,50.0,False,no match
+way/829980144,Dhok Sood Gangal Awan,46.1,RDA approved,,,,42.9,True,no match
+way/829980144,Dhok Sood Gangal Awan,46.1,RDA illegal,,,,56.4,True,no match
+way/842464857,PTV Colony,5.3,CDA registered,,,,53.8,True,no match
+way/842464857,PTV Colony,5.3,CDA illegal,"PTV Colony, Simly Dam Road",illegal,,100.0,True,accepted
+way/842464857,PTV Colony,5.3,RDA approved,,,,60.9,False,no match
+way/842464857,PTV Colony,5.3,RDA illegal,,,,63.6,False,no match
+way/867009416,Top City-1,278.8,CDA registered,,,,57.1,False,no match
+way/867009416,Top City-1,278.8,CDA illegal,,,,60.0,False,no match
+way/867009416,Top City-1,278.8,RDA approved,Top City,approved,approved over an area measuring 9681 kanal,88.9,True,needs review
+way/867009416,Top City-1,278.8,RDA illegal,,,,73.7,True,no match
+way/867010470,Mumtaz City,285.1,CDA registered,,,,63.6,False,no match
+way/867010470,Mumtaz City,285.1,CDA illegal,,,,66.7,False,no match
+way/867010470,Mumtaz City,285.1,RDA approved,Mumtaz City,approved,approved over 3328.79 kanal whereas town planning of extension is approved on 1502.58 kanal (transfer & mortgage deed of extension is in process),100.0,True,accepted
+way/867010470,Mumtaz City,285.1,RDA illegal,Maaz city,illegal,,80.0,True,needs review
+way/887713064,University Town,95.2,CDA registered,,,,44.4,False,no match
+way/887713064,University Town,95.2,RDA approved,University Town,approved,town planning approved over 3454 kanal (transfer & mortgage deed is under process),100.0,True,accepted
+way/887713064,University Town,95.2,RDA illegal,,,,77.4,True,no match
+relation/12138172,Bahria Town Awami Villas 3,60.1,CDA registered,,,,65.1,False,no match
+relation/12138172,Bahria Town Awami Villas 3,60.1,CDA illegal,,,,62.5,False,no match
+relation/12138172,Bahria Town Awami Villas 3,60.1,RDA approved,,,,63.4,True,no match
+relation/12138172,Bahria Town Awami Villas 3,60.1,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,80.0,True,needs review
+way/894217563,Capital Smart City,2602.5,CDA registered,,,,62.5,False,no match
+way/894217563,Capital Smart City,2602.5,CDA illegal,,,,64.5,False,no match
+way/894217563,Capital Smart City,2602.5,RDA approved,Capital Smart City,approved,approved over an area measuring 7376 kanal.,100.0,True,accepted
+way/894217563,Capital Smart City,2602.5,RDA illegal,Capital Smart City Phase II,illegal,,89.0,True,needs review
+way/895018178,Naval Anchorage,104.6,CDA registered,Naval Anchorage,approved,LOP: Approved; NOC: Issued; 3702.70 Kanal,100.0,True,accepted
+way/895018178,Naval Anchorage,104.6,CDA illegal,"Naval Anchorage (Extension), Zone-4",illegal,,80.0,True,needs review
+way/895018178,Naval Anchorage,104.6,RDA approved,,,,52.9,False,no match
+way/895029538,Takbeer-I Housing Complex,11.1,CDA registered,,,,47.4,False,no match
+way/895029538,Takbeer-I Housing Complex,11.1,CDA illegal,,,,42.4,False,no match
+way/895029538,Takbeer-I Housing Complex,11.1,RDA approved,,,,45.2,True,no match
+way/895029538,Takbeer-I Housing Complex,11.1,RDA illegal,,,,53.3,True,no match
+way/899472691,Sector F Defence Villas,40.6,CDA registered,,,,46.8,True,no match
+way/899472691,Sector F Defence Villas,40.6,CDA illegal,,,,57.7,True,no match
+way/899472691,Sector F Defence Villas,40.6,RDA approved,,,,55.6,False,no match
+way/899472691,Sector F Defence Villas,40.6,RDA illegal,,,,58.3,False,no match
+way/899474767,Sector F DHA,141.4,CDA registered,,,,44.4,True,no match
+way/899474767,Sector F DHA,141.4,CDA illegal,,,,43.5,True,no match
+way/899474767,Sector F DHA,141.4,RDA approved,,,,47.1,False,no match
+way/899474767,Sector F DHA,141.4,RDA illegal,,,,50.0,False,no match
+way/899519555,Safari Villas 3,15.5,CDA registered,,,,52.4,True,no match
+way/899519555,Safari Villas 3,15.5,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,80.0,True,needs review
+way/899724234,River Gardens Housing Scheme,72.3,CDA registered,River Garden,approval incomplete,LOP: Approved; NOC: Not Issued; 1079.17 Kanal,100.0,True,accepted
+way/899724234,River Gardens Housing Scheme,72.3,CDA illegal,,,,72.0,True,no match
+way/899724234,River Gardens Housing Scheme,72.3,RDA approved,,,,66.7,False,no match
+way/899724234,River Gardens Housing Scheme,72.3,RDA illegal,,,,78.3,False,no match
+way/899725430,Soan Garden Extension,31.6,CDA registered,Soan Garden Housing Scheme,approval incomplete,LOP: Approved; NOC: Cancelled; 2985 Kanal,80.0,True,needs review
+way/899725430,Soan Garden Extension,31.6,CDA illegal,"Soan Gardens Housing Scheme (Extension), Zone-5",illegal,,100.0,True,accepted
+way/899725430,Soan Garden Extension,31.6,RDA approved,,,,71.1,False,no match
+way/899725430,Soan Garden Extension,31.6,RDA illegal,,,,64.9,False,no match
+way/899729904,Soan Gardens,182.1,CDA registered,Soan Garden Housing Scheme,approval incomplete,LOP: Approved; NOC: Cancelled; 2985 Kanal,100.0,True,accepted
+way/899729904,Soan Gardens,182.1,CDA illegal,"Islamabad Saif Garden, Kirpa Road/Lehtrar Road",illegal,,81.8,True,needs review
+way/899729904,Soan Gardens,182.1,RDA approved,,,,66.7,False,no match
+way/899731818,PWD Housing Society,110.7,CDA registered,,,,33.3,True,no match
+way/899731818,PWD Housing Society,110.7,CDA illegal,Pak PWD Employees Housing Scheme,illegal,,80.0,True,needs review
+way/899731818,PWD Housing Society,110.7,RDA approved,,,,30.8,False,no match
+way/899734554,Police Foundation,182.2,CDA registered,National Police Foundation,approval incomplete,LOP: Approved; NOC: Cancelled; 1325 Kanal,80.0,True,needs review
+way/899734554,Police Foundation,182.2,CDA illegal,"National Police Foundation, O-9",illegal,,80.0,True,needs review
+way/899734554,Police Foundation,182.2,RDA approved,,,,47.4,False,no match
+way/899735189,Doctors Housing Society,16.6,CDA registered,,,,44.4,True,no match
+way/899735189,Doctors Housing Society,16.6,CDA illegal,"Doctors Enclave, Park Road",illegal,,80.0,True,needs review
+way/899735189,Doctors Housing Society,16.6,RDA illegal,,,,54.5,False,no match
+way/899736459,Pakistan Town,53.5,CDA registered,,,,61.5,True,no match
+way/899736459,Pakistan Town,53.5,CDA illegal,"Pakistan Town, Phase-II",illegal,,89.0,True,needs review
+way/899736459,Pakistan Town,53.5,RDA approved,,,,69.6,False,no match
+way/899736459,Pakistan Town,53.5,RDA illegal,,,,75.0,False,no match
+way/899740002,Media Town,78.1,CDA registered,,,,76.2,True,no match
+way/899740002,Media Town,78.1,CDA illegal,"Madina Town, Khanna Dak/Islamabad Expressway",illegal,,85.7,True,needs review
+way/899740002,Media Town,78.1,RDA approved,,,,60.9,True,no match
+way/899740002,Media Town,78.1,RDA illegal,Media Enclave,illegal,,80.0,True,needs review
+way/899747384,CBR Town,48.6,CDA registered,CBR Town,approved,LOP: Approved; NOC: Issued; 1687.85 Kanal,100.0,True,accepted
+way/899747384,CBR Town,48.6,CDA illegal,,,,70.0,True,no match
+way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,CDA registered,,,,45.8,True,no match
+way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,CDA illegal,,,,45.8,True,no match
+way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,RDA approved,,,,47.8,False,no match
+way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,RDA illegal,Account Group Officers Cooperative Housing Scheme,illegal,,95.5,False,needs review
+way/899755156,CBR Town Block B,16.1,CDA registered,CBR Town,approved,LOP: Approved; NOC: Issued; 1687.85 Kanal,80.0,True,needs review
+way/899755156,CBR Town Block B,16.1,CDA illegal,,,,66.7,True,no match
+way/899755156,CBR Town Block B,16.1,RDA approved,,,,69.2,False,no match
+way/899755156,CBR Town Block B,16.1,RDA illegal,,,,71.8,False,no match
+way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,CDA registered,,,,45.8,True,no match
+way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,CDA illegal,,,,45.8,True,no match
+way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,RDA approved,,,,47.8,False,no match
+way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,RDA illegal,Account Group Officers Cooperative Housing Scheme,illegal,,95.5,False,needs review
+way/899885612,D-18 Engineering Co-Operative,242.6,CDA illegal,,,,53.8,False,no match
+way/899885612,D-18 Engineering Co-Operative,242.6,RDA approved,,,,52.6,True,no match
+way/899885612,D-18 Engineering Co-Operative,242.6,RDA illegal,Engineer Cooperative Housing Society,illegal,,84.2,True,needs review
+way/899887280,Margalla View,105.6,CDA registered,Margalla View Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1912.02 Kanal,100.0,True,accepted
+way/899887280,Margalla View,105.6,CDA illegal,"Mid Margalla, Shah Allah Ditta",illegal,,80.0,True,needs review
+way/899887280,Margalla View,105.6,RDA approved,,,,72.7,True,no match
+way/899887280,Margalla View,105.6,RDA illegal,,,,69.0,True,no match
+way/899888548,Cabinet Division Employees CHS,226.0,CDA registered,Cabinet Division Employees Co-operative Housing Society,approved,LOP: Approved; NOC: Issued; 4405 Kanal,100.0,True,accepted
+way/899888548,Cabinet Division Employees CHS,226.0,CDA illegal,,,,42.6,True,no match
+way/899888548,Cabinet Division Employees CHS,226.0,RDA approved,,,,49.1,False,no match
+way/899888548,Cabinet Division Employees CHS,226.0,RDA illegal,,,,59.3,False,no match
+way/902957350,Park View Absurdcity,191.5,CDA registered,Park View City Housing Scheme,approved,LOP: Approved; NOC: Approved; 1067.90 Kanal,82.4,True,needs review
+way/902957350,Park View Absurdcity,191.5,CDA illegal,,,,61.5,True,no match
+way/902957350,Park View Absurdcity,191.5,RDA approved,,,,54.1,False,no match
+way/914656107,Mughalabad,14.2,CDA registered,,,,48.0,False,no match
+way/914656107,Mughalabad,14.2,CDA illegal,,,,54.5,False,no match
+way/914656107,Mughalabad,14.2,RDA approved,,,,57.1,True,no match
+way/914656107,Mughalabad,14.2,RDA illegal,,,,46.2,True,no match
+way/914906806,Shiwala,1.3,CDA registered,,,,43.5,False,no match
+way/914906806,Shiwala,1.3,CDA illegal,,,,46.2,False,no match
+way/914906806,Shiwala,1.3,RDA approved,,,,66.7,True,no match
+way/914906806,Shiwala,1.3,RDA illegal,,,,54.5,True,no match
+way/916119993,Mohala Sheikhan,2.2,CDA registered,,,,46.7,False,no match
+way/916119993,Mohala Sheikhan,2.2,CDA illegal,,,,48.5,False,no match
+way/916119993,Mohala Sheikhan,2.2,RDA approved,,,,53.3,True,no match
+way/916119993,Mohala Sheikhan,2.2,RDA illegal,,,,55.2,True,no match
+relation/8210733,Askari 11,16.4,CDA registered,,,,47.1,False,no match
+relation/8210733,Askari 11,16.4,CDA illegal,,,,50.0,False,no match
+relation/8210733,Askari 11,16.4,RDA approved,,,,50.0,True,no match
+relation/8210733,Askari 11,16.4,RDA illegal,,,,55.6,True,no match
+way/956597992,Blue World City,1568.7,CDA registered,,,,54.5,False,no match
+way/956597992,Blue World City,1568.7,CDA illegal,,,,56.0,False,no match
+way/956597992,Blue World City,1568.7,RDA approved,,,,56.0,True,no match
+way/956597992,Blue World City,1568.7,RDA illegal,Blue World City,illegal,,100.0,True,accepted
+way/977476475,Sabar,3.8,CDA registered,,,,40.0,False,no match
+way/977476475,Sabar,3.8,CDA illegal,,,,44.4,False,no match
+way/977476475,Sabar,3.8,RDA approved,,,,66.7,True,no match
+way/977476475,Sabar,3.8,RDA illegal,,,,66.7,True,no match
+way/978672436,Yar Muhammad Society,54.8,CDA registered,,,,41.2,True,no match
+way/978672436,Yar Muhammad Society,54.8,CDA illegal,"Yar Muhammad Society, Banni Gala",illegal,,100.0,True,accepted
+way/978672436,Yar Muhammad Society,54.8,RDA approved,,,,41.7,False,no match
+way/978672436,Yar Muhammad Society,54.8,RDA illegal,,,,58.3,False,no match
+way/981598573,Faisal Colony,34.6,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,needs review
+way/981598573,Faisal Colony,34.6,CDA illegal,,,,60.9,True,no match
+way/985209789,PHA Flats,3.5,CDA registered,,,,43.5,True,no match
+way/985209789,PHA Flats,3.5,CDA illegal,,,,60.0,True,no match
+way/985209789,PHA Flats,3.5,RDA approved,,,,48.0,False,no match
+way/985209789,PHA Flats,3.5,RDA illegal,,,,57.1,False,no match
+way/1006083181,Changa Bangial,28.7,CDA registered,,,,50.0,False,no match
+way/1006083181,Changa Bangial,28.7,CDA illegal,,,,55.2,False,no match
+way/1006083181,Changa Bangial,28.7,RDA approved,,,,62.1,True,no match
+way/1006083181,Changa Bangial,28.7,RDA illegal,,,,63.6,True,no match
+way/1014286385,Taj Residencia,157.4,CDA registered,,,,64.5,False,no match
+way/1014286385,Taj Residencia,157.4,CDA illegal,,,,69.0,False,no match
+way/1014286385,Taj Residencia,157.4,RDA approved,Taj Residencia,approved,"lop approved over an area of 2424.70 kanal, whereas sanction letter withdrawn.",100.0,True,accepted
+way/1014286385,Taj Residencia,157.4,RDA illegal,Wah Residencia,illegal,,85.7,True,needs review
+way/1025430438,Defense Housing Scheme Chakra,12.0,CDA registered,,,,51.9,False,no match
+way/1025430438,Defense Housing Scheme Chakra,12.0,CDA illegal,,,,50.0,False,no match
+way/1025430438,Defense Housing Scheme Chakra,12.0,RDA approved,,,,55.6,True,no match
+way/1025430438,Defense Housing Scheme Chakra,12.0,RDA illegal,,,,71.4,True,no match
+way/1026187344,Karot Power Colony,59.6,CDA registered,,,,64.7,False,no match
+way/1026187344,Karot Power Colony,59.6,CDA illegal,,,,57.1,False,no match
+way/1026187344,Karot Power Colony,59.6,RDA approved,,,,64.5,True,no match
+way/1026187344,Karot Power Colony,59.6,RDA illegal,,,,61.9,True,no match
+relation/13773099,Kohinoor Mill,68.8,CDA registered,,,,40.0,False,no match
+relation/13773099,Kohinoor Mill,68.8,CDA illegal,,,,46.2,False,no match
+relation/13773099,Kohinoor Mill,68.8,RDA approved,,,,51.9,True,no match
+relation/13773099,Kohinoor Mill,68.8,RDA illegal,,,,53.8,True,no match
+relation/13773096,Faisal Colony,35.0,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,needs review
+relation/13773096,Faisal Colony,35.0,CDA illegal,,,,60.9,True,no match
+relation/13774126,Jhangi Sayedan,519.7,CDA registered,,,,48.3,True,no match
+relation/13774126,Jhangi Sayedan,519.7,CDA illegal,"Jhangi Sayedaan Homes, H-15",illegal,,80.0,True,needs review
+relation/13774126,Jhangi Sayedan,519.7,RDA approved,,,,44.4,False,no match
+relation/13774126,Jhangi Sayedan,519.7,RDA illegal,,,,66.7,False,no match
+relation/13773098,Chistiabad,6.7,CDA registered,,,,52.2,True,no match
+relation/13773098,Chistiabad,6.7,CDA illegal,,,,50.0,True,no match
+relation/13773098,Chistiabad,6.7,RDA approved,,,,57.1,False,no match
+relation/13773098,Chistiabad,6.7,RDA illegal,,,,60.0,False,no match
+way/1032654770,Sarfraz Town,2.3,CDA registered,,,,64.0,True,no match
+way/1032654770,Sarfraz Town,2.3,CDA illegal,,,,75.0,True,no match
+way/1032654770,Sarfraz Town,2.3,RDA approved,,,,64.0,False,no match
+way/1085905909,French Colony Slum,4.1,CDA registered,,,,52.9,True,no match
+way/1085905909,French Colony Slum,4.1,CDA illegal,,,,51.2,True,no match
+way/1085905909,French Colony Slum,4.1,RDA approved,,,,64.5,False,no match
+way/1085905909,French Colony Slum,4.1,RDA illegal,,,,64.7,False,no match
+way/1126441293,Mian Muhammad Baksh City,42.4,CDA registered,,,,52.6,False,no match
+way/1126441293,Mian Muhammad Baksh City,42.4,CDA illegal,,,,59.6,False,no match
+way/1126441293,Mian Muhammad Baksh City,42.4,RDA approved,,,,51.4,True,no match
+way/1126441293,Mian Muhammad Baksh City,42.4,RDA illegal,mian muhammad bakhsh city (MMB city),illegal,,98.0,True,accepted
+way/1133776685,Qurtaba City,395.8,CDA registered,,,,60.9,False,no match
+way/1133776685,Qurtaba City,395.8,CDA illegal,,,,63.6,False,no match
+way/1133776685,Qurtaba City,395.8,RDA approved,Qurtaba City,approved,approved by tma over 7148 kanala but extension is illegal,100.0,True,accepted
+way/1133776685,Qurtaba City,395.8,RDA illegal,TAB city,illegal,,80.0,True,needs review
+way/1133776691,Khaniyal Homes,30.5,CDA registered,,,,48.3,False,no match
+way/1133776691,Khaniyal Homes,30.5,CDA illegal,,,,72.0,False,no match
+way/1133776691,Khaniyal Homes,30.5,RDA approved,,,,47.1,True,no match
+way/1133776691,Khaniyal Homes,30.5,RDA illegal,Khanyal Homes,illegal,,96.3,True,accepted
+way/1134245679,Eighteen Islamabad,183.7,CDA registered,,,,47.1,False,no match
+way/1134245679,Eighteen Islamabad,183.7,CDA illegal,,,,50.0,False,no match
+way/1134245679,Eighteen Islamabad,183.7,RDA approved,Eighteen (Elite Reverie),approved,town planning approved over  4839 kanal (transfer & mortgage deed is under process),100.0,True,accepted
+way/1134245679,Eighteen Islamabad,183.7,RDA illegal,,,,55.6,True,no match
+way/1134745334,DHA IV: River View South Block,402.7,CDA registered,,,,44.4,False,no match
+way/1134745334,DHA IV: River View South Block,402.7,CDA illegal,,,,50.0,False,no match
+way/1134745334,DHA IV: River View South Block,402.7,RDA approved,,,,46.2,True,no match
+way/1134745334,DHA IV: River View South Block,402.7,RDA illegal,,,,54.9,True,no match
+way/1134745405,DHA Phase 4,226.1,CDA registered,,,,36.4,False,no match
+way/1134745405,DHA Phase 4,226.1,CDA illegal,,,,42.1,False,no match
+way/1134745405,DHA Phase 4,226.1,RDA approved,,,,40.0,True,no match
+way/1134745405,DHA Phase 4,226.1,RDA illegal,,,,42.9,True,no match
+way/1135984804,OPF Housing,165.9,CDA registered,OPF Housing Scheme,approved,LOP: Approved; NOC: Issued; 4683.25 Kanal,100.0,True,accepted
+way/1135984804,OPF Housing,165.9,CDA illegal,,,,36.4,True,no match
+way/1135984804,OPF Housing,165.9,RDA approved,,,,36.4,False,no match
+way/1135984804,OPF Housing,165.9,RDA illegal,OPF Housing Scheme,illegal,,100.0,False,needs review
+way/1144636896,Police Foundation Housing Society,16.6,RDA approved,,,,47.4,True,no match
+way/1144636896,Police Foundation Housing Society,16.6,RDA illegal,National Police Foundation Cooperative Housing Society,illegal,,80.0,True,needs review
+way/1144636902,"NGCP 500kV Grid Station Colony, Chakbeli Mor, Rawat, Islamabad",10.9,CDA registered,,,,38.6,False,no match
+way/1144636902,"NGCP 500kV Grid Station Colony, Chakbeli Mor, Rawat, Islamabad",10.9,CDA illegal,,,,45.9,False,no match
+way/1144636902,"NGCP 500kV Grid Station Colony, Chakbeli Mor, Rawat, Islamabad",10.9,RDA approved,,,,45.0,True,no match
+way/1144636902,"NGCP 500kV Grid Station Colony, Chakbeli Mor, Rawat, Islamabad",10.9,RDA illegal,,,,45.8,True,no match
+way/1146769998,Khana Badosh Basti,1.1,CDA registered,,,,47.4,True,no match
+way/1146769998,Khana Badosh Basti,1.1,CDA illegal,,,,46.8,True,no match
+way/1146769998,Khana Badosh Basti,1.1,RDA approved,,,,54.1,False,no match
+way/1146769998,Khana Badosh Basti,1.1,RDA illegal,,,,57.1,False,no match
+way/1168282350,Chani Bahar,5.4,CDA registered,,,,55.2,False,no match
+way/1168282350,Chani Bahar,5.4,CDA illegal,,,,58.3,False,no match
+way/1168282350,Chani Bahar,5.4,RDA approved,,,,54.5,True,no match
+way/1168282350,Chani Bahar,5.4,RDA illegal,,,,69.2,True,no match
+way/1169170388,Askari 14 Sector D,11.0,CDA registered,,,,51.4,False,no match
+way/1169170388,Askari 14 Sector D,11.0,CDA illegal,,,,55.8,False,no match
+way/1169170388,Askari 14 Sector D,11.0,RDA approved,,,,51.6,True,no match
+way/1169170388,Askari 14 Sector D,11.0,RDA illegal,,,,51.4,True,no match
+way/1176647304,100 Quarter (formerly Christian Colony),4.4,CDA registered,,,,41.5,True,no match
+way/1176647304,100 Quarter (formerly Christian Colony),4.4,CDA illegal,,,,43.8,True,no match
+way/1176647304,100 Quarter (formerly Christian Colony),4.4,RDA approved,,,,44.0,False,no match
+way/1176647304,100 Quarter (formerly Christian Colony),4.4,RDA illegal,,,,47.8,False,no match
+relation/8211672,Allah Abad,101.9,CDA registered,,,,45.5,False,no match
+relation/8211672,Allah Abad,101.9,CDA illegal,,,,60.9,False,no match
+relation/8211672,Allah Abad,101.9,RDA approved,,,,58.3,True,no match
+relation/8211672,Allah Abad,101.9,RDA illegal,,,,70.0,True,no match
+way/1235297380,Satellite Town Wah,7.1,CDA registered,,,,66.7,False,no match
+way/1235297380,Satellite Town Wah,7.1,CDA illegal,,,,64.3,False,no match
+way/1235297380,Satellite Town Wah,7.1,RDA approved,,,,58.1,True,no match
+way/1235297380,Satellite Town Wah,7.1,RDA illegal,,,,57.1,True,no match
+way/1279575386,"F Block, Paris City",7.4,CDA registered,,,,64.5,True,no match
+way/1279575386,"F Block, Paris City",7.4,CDA illegal,,,,48.6,True,no match
+way/1279575386,"F Block, Paris City",7.4,RDA approved,,,,54.5,False,no match
+way/1279575386,"F Block, Paris City",7.4,RDA illegal,,,,62.2,False,no match
+way/1290398151,Gulshan-i-Shumaal,9.9,CDA registered,,,,75.0,False,no match
+way/1290398151,Gulshan-i-Shumaal,9.9,CDA illegal,,,,64.9,False,no match
+way/1290398151,Gulshan-i-Shumaal,9.9,RDA approved,,,,48.5,True,no match
+way/1290398151,Gulshan-i-Shumaal,9.9,RDA illegal,,,,76.5,True,no match
+way/1296560834,French Housing Society,9.7,CDA registered,,,,50.0,False,no match
+way/1296560834,French Housing Society,9.7,CDA illegal,,,,47.6,False,no match
+way/1296560834,French Housing Society,9.7,RDA approved,French Housing Scheme,approved,town planning approved over 101 kanal (transfer & mortgage deed is under process),100.0,True,accepted
+way/1296560834,French Housing Society,9.7,RDA illegal,,,,57.1,True,no match
+way/1298545883,Faisal Town Phase 1 - F18,266.2,CDA illegal,,,,71.4,False,no match
+way/1298545883,Faisal Town Phase 1 - F18,266.2,RDA approved,Faisal Hills-II,approved,"town planning approved over 7300 kanal, transfer & mortgage deed is under process",80.0,True,needs review
+way/1298545883,Faisal Town Phase 1 - F18,266.2,RDA illegal,Faisal Town Phase II,illegal,,89.0,True,needs review
+way/1298722691,Supreme Court Housing Society,92.5,CDA registered,Supreme Court Employees Housing Scheme,approved,LOP: Approved; NOC: Issued; 2222.06 Kanal,80.0,True,needs review
+way/1298722691,Supreme Court Housing Society,92.5,CDA illegal,,,,46.2,True,no match
+way/1298722691,Supreme Court Housing Society,92.5,RDA approved,,,,54.5,True,no match
+way/1298722691,Supreme Court Housing Society,92.5,RDA illegal,,,,54.1,True,no match
+way/1300534964,F17 T & T Society,41.3,CDA registered,T & T Employees Cooperative Housing Society,approved,LOP: Approved; NOC: Issued; 1194.7 Kanal,80.0,True,needs review
+way/1300534964,F17 T & T Society,41.3,CDA illegal,,,,47.6,True,no match
+way/1300534964,F17 T & T Society,41.3,RDA approved,T & T Employees Cooperative Housing Society,approved,town planning approved,80.0,True,needs review
+way/1300534964,F17 T & T Society,41.3,RDA illegal,T&T housing society,illegal,,89.0,True,needs review
+way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,CDA registered,,,,46.6,True,no match
+way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,CDA illegal,,,,47.8,True,no match
+way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,RDA approved,,,,41.3,True,no match
+way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,80.0,True,needs review
+way/1300539020,Murree Hamlets,6.5,CDA registered,,,,48.6,False,no match
+way/1300539020,Murree Hamlets,6.5,CDA illegal,,,,50.0,False,no match
+way/1300539020,Murree Hamlets,6.5,RDA approved,,,,51.6,True,no match
+way/1300539020,Murree Hamlets,6.5,RDA illegal,,,,76.9,True,no match
+way/1300546963,Sky Gardens FGEHA,12.9,CDA registered,,,,59.3,True,no match
+way/1300546963,Sky Gardens FGEHA,12.9,CDA illegal,,,,59.3,True,no match
+way/1300546963,Sky Gardens FGEHA,12.9,RDA approved,,,,66.7,False,no match
+way/1300546963,Sky Gardens FGEHA,12.9,RDA illegal,,,,77.4,False,no match
+way/1305920279,ZTBL Officers' Colony,2.9,CDA registered,,,,55.6,True,no match
+way/1305920279,ZTBL Officers' Colony,2.9,CDA illegal,,,,53.3,True,no match
+way/1305920279,ZTBL Officers' Colony,2.9,RDA approved,,,,56.2,False,no match
+way/1305920279,ZTBL Officers' Colony,2.9,RDA illegal,,,,57.1,False,no match
+way/1341278990,Miskeem Colony,2.0,CDA registered,,,,48.6,True,no match
+way/1341278990,Miskeem Colony,2.0,CDA illegal,,,,58.3,True,no match
+way/1341278990,Miskeem Colony,2.0,RDA approved,,,,59.3,False,no match
+way/1341278990,Miskeem Colony,2.0,RDA illegal,,,,74.1,False,no match
+way/1341278991,Musharraff Colony,1.5,CDA registered,,,,60.6,True,no match
+way/1341278991,Musharraff Colony,1.5,CDA illegal,,,,51.9,True,no match
+way/1341278991,Musharraff Colony,1.5,RDA approved,,,,66.7,False,no match
+way/1341278991,Musharraff Colony,1.5,RDA illegal,,,,66.7,False,no match
+way/1341278992,Hansa Colony,6.2,CDA registered,,,,57.1,True,no match
+way/1341278992,Hansa Colony,6.2,CDA illegal,,,,63.6,True,no match
+way/1341278992,Hansa Colony,6.2,RDA approved,,,,72.0,False,no match
+way/1341278992,Hansa Colony,6.2,RDA illegal,,,,72.0,False,no match
+way/1341278993,J Salik Colony,1.2,CDA registered,,,,53.3,True,no match
+way/1341278993,J Salik Colony,1.2,CDA illegal,,,,58.3,True,no match
+way/1341278993,J Salik Colony,1.2,RDA approved,,,,59.3,False,no match
+way/1341278993,J Salik Colony,1.2,RDA illegal,,,,69.2,False,no match
+way/1362636289,"Meridian 1, EMaar DHA",11.4,CDA registered,,,,45.5,True,no match
+way/1362636289,"Meridian 1, EMaar DHA",11.4,CDA illegal,,,,52.4,True,no match
+way/1362636289,"Meridian 1, EMaar DHA",11.4,RDA approved,,,,46.5,False,no match
+way/1362636289,"Meridian 1, EMaar DHA",11.4,RDA illegal,,,,54.1,False,no match
+way/1384314614,Khalid Colony Phase 2,21.7,CDA registered,,,,51.6,False,no match
+way/1384314614,Khalid Colony Phase 2,21.7,CDA illegal,,,,56.0,False,no match
+way/1384314614,Khalid Colony Phase 2,21.7,RDA approved,,,,64.3,True,no match
+way/1384314614,Khalid Colony Phase 2,21.7,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+relation/13773100,Dhok Mustakeem,47.4,CDA registered,,,,40.0,False,no match
+relation/13773100,Dhok Mustakeem,47.4,CDA illegal,,,,50.0,False,no match
+relation/13773100,Dhok Mustakeem,47.4,RDA approved,,,,40.0,True,no match
+relation/13773100,Dhok Mustakeem,47.4,RDA illegal,,,,48.0,True,no match
+relation/8210738,Chour Harpal,299.7,CDA registered,,,,59.3,False,no match
+relation/8210738,Chour Harpal,299.7,CDA illegal,,,,64.0,False,no match
+relation/8210738,Chour Harpal,299.7,RDA approved,,,,48.0,True,no match
+relation/8210738,Chour Harpal,299.7,RDA illegal,,,,59.3,True,no match
+way/1408824387,PHA Flats,6.3,CDA registered,,,,43.5,True,no match
+way/1408824387,PHA Flats,6.3,CDA illegal,,,,60.0,True,no match
+way/1408824387,PHA Flats,6.3,RDA approved,,,,48.0,False,no match
+way/1408824387,PHA Flats,6.3,RDA illegal,,,,57.1,False,no match
+relation/13773097,Golra,25.2,CDA registered,,,,40.0,True,no match
+relation/13773097,Golra,25.2,CDA illegal,,,,40.0,True,no match
+relation/13773097,Golra,25.2,RDA approved,,,,44.4,False,no match
+relation/13773097,Golra,25.2,RDA illegal,,,,54.5,False,no match
+way/1460467240,Askari Towers,4.2,CDA registered,,,,53.8,True,no match
+way/1460467240,Askari Towers,4.2,CDA illegal,,,,60.9,True,no match
+way/1460467240,Askari Towers,4.2,RDA approved,,,,57.1,False,no match
+way/1460467240,Askari Towers,4.2,RDA illegal,,,,69.6,False,no match
+way/1460468995,Askari Towers 2,4.5,CDA registered,,,,57.1,True,no match
+way/1460468995,Askari Towers 2,4.5,CDA illegal,,,,62.1,True,no match
+way/1460468995,Askari Towers 2,4.5,RDA approved,,,,60.0,False,no match
+way/1460468995,Askari Towers 2,4.5,RDA illegal,,,,64.3,False,no match
+way/1487279953,Al zafar Residency,1.9,CDA registered,,,,68.6,True,no match
+way/1487279953,Al zafar Residency,1.9,CDA illegal,,,,70.6,True,no match
+way/1487279953,Al zafar Residency,1.9,RDA approved,,,,66.7,False,no match
+way/1487279953,Al zafar Residency,1.9,RDA illegal,,,,68.8,False,no match
+way/1494694203,Bahria Hamlets,94.8,CDA registered,,,,62.1,False,no match
+way/1494694203,Bahria Hamlets,94.8,CDA illegal,,,,57.9,False,no match
+way/1494694203,Bahria Hamlets,94.8,RDA approved,,,,62.1,True,no match
+way/1494694203,Bahria Hamlets,94.8,RDA illegal,,,,68.8,True,no match
+way/1494694210,Awami Villas 5,2.0,CDA registered,,,,48.8,False,no match
+way/1494694210,Awami Villas 5,2.0,CDA illegal,,,,66.7,False,no match
+way/1494694210,Awami Villas 5,2.0,RDA approved,,,,75.9,True,no match
+way/1494694210,Awami Villas 5,2.0,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,needs review
+way/1494960080,Lakeview Block,12.1,CDA registered,,,,57.1,False,no match
+way/1494960080,Lakeview Block,12.1,CDA illegal,,,,71.4,False,no match
+way/1494960080,Lakeview Block,12.1,RDA approved,,,,52.2,True,no match
+way/1494960080,Lakeview Block,12.1,RDA illegal,,,,71.4,True,no match
+way/1495364723,Sector E Safari Homes,8.1,CDA registered,,,,47.4,True,no match
+way/1495364723,Sector E Safari Homes,8.1,CDA illegal,,,,55.8,True,no match
+way/1495364723,Sector E Safari Homes,8.1,RDA approved,,,,50.0,False,no match
+way/1495364725,Sector A Safari Homes,3.0,CDA registered,,,,47.4,False,no match
+way/1495364725,Sector A Safari Homes,3.0,CDA illegal,,,,52.9,False,no match
+way/1495364725,Sector A Safari Homes,3.0,RDA approved,,,,50.0,True,no match
+way/1495364725,Sector A Safari Homes,3.0,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/1495772394,Sector B Safari Homes,14.9,CDA registered,,,,47.4,False,no match
+way/1495772394,Sector B Safari Homes,14.9,CDA illegal,,,,52.4,False,no match
+way/1495772394,Sector B Safari Homes,14.9,RDA approved,,,,50.0,True,no match
+way/1495772394,Sector B Safari Homes,14.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/1495772399,Sector C-Extension Safari Homes,1.3,CDA registered,,,,55.6,False,no match
+way/1495772399,Sector C-Extension Safari Homes,1.3,CDA illegal,,,,58.2,False,no match
+way/1495772399,Sector C-Extension Safari Homes,1.3,RDA approved,,,,61.3,True,no match
+way/1495772399,Sector C-Extension Safari Homes,1.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,needs review
+way/1495773685,Safari Valley Umar Block,57.7,CDA registered,,,,51.0,False,no match
+way/1495773685,Safari Valley Umar Block,57.7,CDA illegal,,,,63.4,False,no match
+way/1495773685,Safari Valley Umar Block,57.7,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,needs review
+way/1495773685,Safari Valley Umar Block,57.7,RDA illegal,,,,65.0,True,no match
+way/1497602099,Safari Villas 2,15.4,CDA registered,,,,52.4,True,no match
+way/1497602099,Safari Villas 2,15.4,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,81.1,True,needs review
+way/1497602099,Safari Villas 2,15.4,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),100.0,False,needs review
+way/1521210833,MPCHS Block-E,158.0,CDA registered,,,,51.9,False,no match
+way/1521210833,MPCHS Block-E,158.0,CDA illegal,,,,45.3,False,no match
+way/1521210833,MPCHS Block-E,158.0,RDA approved,,,,45.8,True,no match
+way/1521210833,MPCHS Block-E,158.0,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,needs review
+way/1521240525,MPCHS Block-C,138.8,CDA registered,,,,48.1,False,no match
+way/1521240525,MPCHS Block-C,138.8,CDA illegal,,,,45.3,False,no match
+way/1521240525,MPCHS Block-C,138.8,RDA approved,,,,41.8,True,no match
+way/1521240525,MPCHS Block-C,138.8,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,needs review
+way/1534265768,DHA Margalla Enclave,261.6,CDA registered,,,,64.7,True,no match
+way/1534265768,DHA Margalla Enclave,261.6,CDA illegal,,,,68.6,True,no match
+way/1534265768,DHA Margalla Enclave,261.6,RDA approved,,,,71.8,False,no match
+way/1534265768,DHA Margalla Enclave,261.6,RDA illegal,,,,66.7,False,no match
+relation/21173333,Barwala,5.2,CDA registered,,,,52.2,False,no match
+relation/21173333,Barwala,5.2,CDA illegal,,,,55.6,False,no match
+relation/21173333,Barwala,5.2,RDA approved,,,,52.6,True,no match
+relation/21173333,Barwala,5.2,RDA illegal,,,,52.6,True,no match
+relation/21173336,Dadochha,8.3,CDA registered,,,,50.0,False,no match
+relation/21173336,Dadochha,8.3,CDA illegal,,,,41.7,False,no match
+relation/21173336,Dadochha,8.3,RDA approved,,,,37.0,True,no match
+relation/21173336,Dadochha,8.3,RDA illegal,,,,53.3,True,no match
+relation/21173377,Khanpur,2.0,CDA registered,,,,36.4,False,no match
+relation/21173377,Khanpur,2.0,CDA illegal,,,,42.1,False,no match
+relation/21173377,Khanpur,2.0,RDA approved,,,,44.4,True,no match
+relation/21173377,Khanpur,2.0,RDA illegal,,,,71.4,True,no match
+relation/21191396,New Chak Shahzad,4.9,CDA registered,,,,51.6,True,no match
+relation/21191396,New Chak Shahzad,4.9,CDA illegal,,,,51.6,True,no match
+relation/21191396,New Chak Shahzad,4.9,RDA approved,,,,45.2,False,no match
+relation/21191396,New Chak Shahzad,4.9,RDA illegal,,,,53.3,False,no match
+way/1562060920,Laboratory Colony,1.4,CDA registered,,,,72.7,False,no match
+way/1562060920,Laboratory Colony,1.4,CDA illegal,,,,59.3,False,no match
+way/1562060920,Laboratory Colony,1.4,RDA approved,,,,66.7,True,no match
+way/1562060920,Laboratory Colony,1.4,RDA illegal,,,,73.3,True,no match
+way/1572370696,Shahzad Colony Rawalpindi,7.0,CDA registered,,,,53.3,False,no match
+way/1572370696,Shahzad Colony Rawalpindi,7.0,CDA illegal,,,,58.3,False,no match
+way/1572370696,Shahzad Colony Rawalpindi,7.0,RDA approved,,,,66.7,True,no match
+way/1572370696,Shahzad Colony Rawalpindi,7.0,RDA illegal,,,,74.1,True,no match
+way/1573604919,Dhoke Hassu North,33.1,CDA registered,,,,37.5,False,no match
+way/1573604919,Dhoke Hassu North,33.1,CDA illegal,,,,47.6,False,no match
+way/1573604919,Dhoke Hassu North,33.1,RDA approved,,,,46.2,True,no match
+way/1573604919,Dhoke Hassu North,33.1,RDA illegal,,,,48.5,True,no match
+way/1577431534,Bahria Garden City Zone 4,24.8,CDA registered,Bahria Garden City,approval incomplete,LOP: Approved; NOC: Not Issued; 3232.4 Kanal,83.7,True,needs review
+way/1577431534,Bahria Garden City Zone 4,24.8,CDA illegal,"Bahria Garden City (Extension), Zone-5",illegal,,80.0,True,needs review
+way/1577431534,Bahria Garden City Zone 4,24.8,RDA approved,,,,57.9,False,no match
+way/1590420551,Bahria Garden City Zone 1,35.3,CDA registered,Bahria Garden City,approval incomplete,LOP: Approved; NOC: Not Issued; 3232.4 Kanal,83.7,True,needs review
+way/1590420551,Bahria Garden City Zone 1,35.3,CDA illegal,"Bahria Garden City (Extension), Zone-5",illegal,,80.0,True,needs review
+way/1590420551,Bahria Garden City Zone 1,35.3,RDA approved,,,,63.2,False,no match

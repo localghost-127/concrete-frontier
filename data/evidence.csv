@@ -1,0 +1,38 @@
+measure,value
+"near, converted",0.6461
+"near, never converted",0.0567
+"near, never converted, matched",0.3421
+"near new, converted",0.4174
+"near new, never converted",0.0366
+"near new, never converted, matched",0.0616
+in blocks over 10 ha with 2017 built land,0.8658
+within 50 m of 2017 built land,0.5995
+"reversed by 2021, km2",48.569
+"near new, converted, low",0.3772
+"near new, converted, high",0.4541
+"near new, never converted, matched, low",0.0567
+"near new, never converted, matched, high",0.0669
+"near new, converted, Islamabad Capital Territory",0.467
+"near new, never converted, matched, Islamabad Capital Territory",0.0875
+"near new, converted, Rawalpindi City",0.5185
+"near new, never converted, matched, Rawalpindi City",0.1604
+"near new, converted, Rawalpindi Cantonment",0.5979
+"near new, never converted, matched, Rawalpindi Cantonment",0.075
+"near new, converted, Rawalpindi Saddar",0.6406
+"near new, never converted, matched, Rawalpindi Saddar",0.1107
+"near new, converted, Taxila",0.5724
+"near new, never converted, matched, Taxila",0.1065
+"near new, converted, Gujar Khan",0.3824
+"near new, never converted, matched, Gujar Khan",0.0555
+"near new, converted, Kallar Syedan",0.2923
+"near new, never converted, matched, Kallar Syedan",0.0352
+"near new, converted, Kahuta",0.2348
+"near new, never converted, matched, Kahuta",0.0388
+"near new, converted, Kotli Sattian",0.1334
+"near new, never converted, matched, Kotli Sattian",0.0342
+"near new, converted, Murree",0.1162
+"near new, never converted, matched, Murree",0.0492
+"near new, converted, 2018",0.4817
+"near new, converted, 2019",0.4764
+"near new, converted, 2020",0.3822
+"near new, converted, 2021",0.2825
