@@ -63,7 +63,7 @@ Distances are to the nearest of the five roads in `config/osm_tags.yaml`, worked
 
 ## Matches settled by hand
 
-`review/needs_review.csv` holds the close names and the decision on each: 27 yes, 46 no, 16 left blank. The reason for each is in the file, along with the location the list gives. Where a decision puts an area in the "illegal" group, it rests on:
+`review/needs_review.csv` holds the close names and the decision on each: 27 yes, 72 no, 17 left blank. The reason for each is in the file, along with the location the list gives. Where a decision puts an area in the "illegal" group, it rests on:
 
 - Police Foundation: CDA's entry says O-9, and OpenStreetMap has "O-9 NPF Islamabad" inside the outline.
 - Police Foundation Housing Society, a separate outline: RDA's entry says Rawat, which is 2.4 km from it.
@@ -71,7 +71,7 @@ Distances are to the nearest of the five roads in `config/osm_tags.yaml`, worked
 - PWD Housing Society: CDA's illegal list has one PWD entry, Pak PWD Employees Housing Scheme, under Zone 5, and this is the only PWD scheme mapped there.
 - Safari Homes and Khalid Block: RDA's entry names the two together, at Takht Pari, and on the map they are neighbours. One of the Safari Homes sectors, E, is on the Islamabad side of the boundary, but it belongs to the same scheme.
 
-A no means a different name, or another phase or place. A blank means the outline could be the listed phase or its neighbour, or that two entries fit equally well.
+When a name is ruled out, the next closest one on the same list is looked at, until none scores 80 or more. A no means a different name, or another phase or place. A blank means the outline could be the listed phase or its neighbour, or that two entries fit equally well.
 
 ## Spot check
 
@@ -80,6 +80,6 @@ A no means a different name, or another phase or place. A blank means the outlin
 - An AI model (Claude) read the images once. The readings were committed before they were joined to `review/spot_check_key.csv`, which has the map's answers. That file was already in the repository. There was no second reader.
 - Classes: *open*; *laid out* (housing streets or plots, or ground graded for them); *settled* (a yard, street, plot or cleared lot in or beside a development); *building*. "Settled" is generous, because the annual maps mean whole settled areas.
 - Converted cells: 15 open in 2021, 5 changed from open to settled, 5 already laid out or built in 2017. Unchanged cells: 24 of 25 open in 2021, none changed.
-- Weighted by each tehsil's converted area, 20% (9–39%) changed from open to settled, which is 25 to 113 km² of the 289 km². Counting everything settled by 2021, whenever it began, gives 39% (23–59%, 66 to 170 km²). Leaving out the two borderline places gives 12% (4–31%, 13 to 89 km²).
+- Weighted by each tehsil's converted area, 20% (9–39%) changed from open to settled, which is 25 to 113 km² of the 289 km². Counting everything settled by 2021, whenever it began, gives 39% (23–59%, 66 to 170 km²). Counting the two borderline places as unchanged gives 12% (4–31%, 13 to 89 km²).
 - The intervals are 95% Wilson intervals with the sample size reduced for uneven weights. They cover sampling only, not misread images. Two of the five changed places (a lot cleared beside a road, and ground cleared beside a house) are borderline, and so is one open one (a terrace between houses).
 - With none going from open to settled among 25 unchanged places, the check can't measure conversion the maps missed.

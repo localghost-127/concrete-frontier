@@ -80,29 +80,36 @@ def main():
         for kind, group in lists.groupby('list', sort=False):
             authority = group.authority.iloc[0]
             here = (o.share_ict if authority == 'CDA' else 1 - o.share_ict) >= MIN_SHARE
-            pool = [(n, i) for n, i in names if i in group.index]
-            s, k = best(o.name, [n for n, _ in pool])
-            if without_sector(o.name) != o.name:  # a match without the sector number is only a hint
-                t, j = best(without_sector(o.name), [n for n, _ in pool])
-                s, k = max((s, k), (min(t, ACCEPT - 1), j), key=lambda x: x[0])
-            loose = [(n, i) for n, i in hints if i in group.index]
-            t, j = best(o.name, [n for n, _ in loose])
-            if min(t, ACCEPT - 1) > s:  # one half of an 'A & B' entry
-                s, k, pool = min(t, ACCEPT - 1), len(pool), pool + [loose[j]]
-            if k is None:
-                continue
-            e = lists.loc[pool[k][1]]
-            d = decision(s)
-            if d == 'accepted' and not here:
-                d = 'needs review'  # same name, but the scheme lies in the other authority's area
-            shown = WITHHELD if PERSON.search(e.official_name) else e.official_name
-            if d == 'no match':
-                shown = ''  # a name this far off says nothing about either place
-            answer, reason = answers.get((o.osm_id, kind, shown), ('', ''))
-            if d == 'needs review' and answer in ('yes', 'no'):
-                d = 'accepted' if answer == 'yes' else 'no match'
-            rows.append((o.osm_id, o.name, round(o.ha, 1), kind, shown, e.official_status if shown else '', e.note if shown else '', round(s, 1), here, d,
-                         e.location if shown else '', answer, reason))
+            ruled_out = set()
+            while True:  # after a 'no', the next closest name gets its turn
+                pool = [(n, i) for n, i in names if i in group.index and lists.official_name[i] not in ruled_out]
+                s, k = best(o.name, [n for n, _ in pool])
+                if without_sector(o.name) != o.name:  # a match without the sector number is only a hint
+                    t, j = best(without_sector(o.name), [n for n, _ in pool])
+                    s, k = max((s, k), (min(t, ACCEPT - 1), j), key=lambda x: x[0])
+                loose = [(n, i) for n, i in hints if i in group.index and lists.official_name[i] not in ruled_out]
+                t, j = best(o.name, [n for n, _ in loose])
+                if min(t, ACCEPT - 1) > s:  # one half of an 'A & B' entry
+                    s, k, pool = min(t, ACCEPT - 1), len(pool), pool + [loose[j]]
+                if k is None:
+                    break
+                e = lists.loc[pool[k][1]]
+                d = decision(s)
+                if d == 'accepted' and not here:
+                    d = 'needs review'  # same name, but the scheme lies in the other authority's area
+                shown = WITHHELD if PERSON.search(e.official_name) else e.official_name
+                if d == 'no match':
+                    if ruled_out:
+                        break
+                    shown = ''  # a name this far off says nothing about either place
+                answer, reason = answers.get((o.osm_id, kind, shown), ('', ''))
+                if d == 'needs review' and answer in ('yes', 'no'):
+                    d = 'accepted' if answer == 'yes' else 'no match'
+                rows.append((o.osm_id, o.name, round(o.ha, 1), kind, shown, e.official_status if shown else '', e.note if shown else '', round(s, 1), here, d,
+                             e.location if shown else '', answer, reason))
+                if answer != 'no' or d != 'no match':
+                    break
+                ruled_out.add(e.official_name)
     m = pd.DataFrame(rows, columns=['osm_id', 'osm_name', 'hectares', 'list', 'official_name', 'official_status', 'note',
                                     'score', 'in_authority_area', 'result', 'official_location', 'decision', 'reason'])
     # a weak best match in the wrong area says nothing, unless it has been looked at by hand

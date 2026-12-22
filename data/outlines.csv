@@ -222,7 +222,7 @@ way/888217862,Sector A,103.9,0.0,0.0,name too general,93.27,13.77,61.59,62.11,66
 way/888220033,Sector C,71.4,0.0,0.0,name too general,12.8,4.77,12.8,12.8,12.8
 way/888220717,Sector B,37.6,0.0,0.0,name too general,26.64,5.0,26.08,26.08,26.63
 way/888224204,Sector D,48.4,0.0,0.0,name too general,0.52,0.09,0.52,0.52,0.52
-relation/12138172,Bahria Town Awami Villas 3,60.1,0.0,0.0,no match on the lists,56.66,1.14,7.43,7.81,25.97
+relation/12138172,Bahria Town Awami Villas 3,60.1,0.0,0.0,needs review,56.66,1.14,7.43,7.81,25.97
 way/892388483,Sector F,492.5,0.0,0.0,name too general,435.62,4.14,46.56,47.34,116.35
 way/894217563,Capital Smart City,2602.5,0.0,373.1,larger than approved,2443.11,1.09,17.0,25.54,73.34
 way/894298908,Block B,10.8,1.0,0.0,name too general,0.0,0.0,0.0,0.0,0.0
@@ -321,7 +321,7 @@ way/1274950344,Appartments,2.1,0.0,0.0,name too general,0.0,0.0,0.0,0.0,0.0
 way/1279575386,"F Block, Paris City",7.4,1.0,0.0,no match on the lists,0.0,0.0,0.0,0.0,0.0
 way/1290398151,Gulshan-i-Shumaal,9.9,0.0,0.0,no match on the lists,1.2,0.08,0.93,0.93,0.99
 way/1296560834,French Housing Society,9.7,0.0,5.1,larger than approved,6.95,0.08,4.16,4.16,4.33
-way/1298545883,Faisal Town Phase 1 - F18,266.2,0.0,0.0,needs review,92.9,1.95,67.62,67.62,79.62
+way/1298545883,Faisal Town Phase 1 - F18,266.2,0.0,0.0,no match on the lists,92.9,1.95,67.62,67.62,79.62
 way/1298552103,Block C,70.8,0.0,0.0,name too general,57.11,0.08,16.98,16.98,30.39
 way/1298722691,Supreme Court Housing Society,92.5,0.621,112.4,approved,91.31,0.23,1.25,1.36,1.55
 way/1300534964,F17 T & T Society,41.3,0.782,60.4,approved,6.59,0.78,5.68,5.68,5.69
