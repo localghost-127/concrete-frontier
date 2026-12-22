@@ -62,6 +62,14 @@ def matched_interval(flag, distance, target, pool, block, draws=1000, seed=2017)
     return tuple(tuple(np.percentile(x, (2.5, 97.5))) for x in (own, matched))
 
 
+def weighted_share(hit, weight):
+    """Weighted share with a 95% Wilson interval, using the sample size the uneven weights leave (Kish)."""
+    hit, w = np.asarray(hit, float), np.asarray(weight, float)
+    p, n, z = (w * hit).sum() / w.sum(), w.sum() ** 2 / (w ** 2).sum(), 1.96
+    middle, half = p + z * z / (2 * n), z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return p, (middle - half) / (1 + z * z / n), (middle + half) / (1 + z * z / n)
+
+
 def bounds(year, open_start, reference_built, reference_year):
     """Masks (lower, upper) for conversion by reference_year.
 

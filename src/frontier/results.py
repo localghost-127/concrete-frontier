@@ -10,6 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from frontier.change import weighted_share
 from frontier.tables import GROUPS, ON_A_LIST
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -125,6 +126,8 @@ def compute():
     for t in ('Murree', 'Kotli Sattian', 'Rawalpindi Saddar', 'Rawalpindi Cantonment'):
         r[f'{t}_near_share'] = 100 * r[f'{t}_near'] / r[f'{t}_annual']
     todo = pd.read_csv(ROOT / 'review' / 'needs_review.csv')
+    r['review_yes'], r['review_no'] = (todo.decision == 'yes').sum(), (todo.decision == 'no').sum()
+    todo = todo[todo.decision.isna()]
     r['review_rows'] = len(todo)
     maybe = todo[(todo.official_status == 'illegal') & (todo.current_group == 'needs review')].osm_id.unique()
     r['maybe_illegal_n'] = len(maybe)
@@ -135,6 +138,25 @@ def compute():
     for s in o[o.group == 'CDA sector'].itertuples():
         r.update({f'sector {s.name}_{k}': r.get(f'sector {s.name}_{k}', 0) + v for k, v in (
             ('low', s.both_ha), ('annual', s.annual_maps_ha), ('high', s.either_ha))})
+    r.update(spot_check(c[annual].groupby('tehsil').cells.sum(), r['annual']))
+    return r
+
+
+def spot_check(converted_cells, annual_km2):
+    """What the 50 points looked like in dated images, and what that says about the converted area of the annual maps."""
+    d = pd.read_csv(ROOT / 'review' / 'spot_check.csv').merge(pd.read_csv(ROOT / 'review' / 'spot_check_key.csv'), on='id')
+    new = (d.class_2017 == 'open') & (d.class_2021 != 'open')
+    on_map = d.map_says == 'converted'
+    r = {'spot_n': on_map.sum(), 'spot_new': (on_map & new).sum(), 'spot_early': (on_map & (d.class_2017 != 'open')).sum(),
+         'spot_open': (on_map & (d.class_2021 == 'open')).sum(), 'spot_same_n': (~on_map).sum(),
+         'spot_same_open': (~on_map & (d.class_2021 == 'open')).sum(), 'spot_same_other': (~on_map & (d.class_2021 != 'open')).sum(),
+         'spot_same_new': (~on_map & new).sum()}
+    # each point stands for its share of its tehsil's converted land
+    t = d.tehsil[on_map]
+    weight = t.map(converted_cells) / t.map(t.value_counts())
+    for k, hit in (('new', new), ('settled', d.class_2021 != 'open')):
+        r.update({f'spot_{k}_{i}': 100 * v for i, v in zip(('share', 'low', 'high'), weighted_share(hit[on_map], weight))})
+        r.update({f'spot_{k}_{i}_km2': r[f'spot_{k}_{i}'] / 100 * annual_km2 for i in ('share', 'low', 'high')})
     return r
 
 

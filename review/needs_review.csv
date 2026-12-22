@@ -1,46 +1,46 @@
 ﻿osm_id,osm_name,hectares,list,official_name,official_status,note,score,in_authority_area,decision,current_group
 way/894217563,Capital Smart City,2602.5,RDA illegal,Capital Smart City Phase II,illegal,,89.0,True,,larger than approved
 way/562144509,Bahria Enclave,1054.5,CDA registered,Bahria Enclave Phase-I Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 12543.11 Kanal,89.0,True,,needs review
-way/562144509,Bahria Enclave,1054.5,CDA illegal,Babar Enclave,illegal,,81.5,True,,needs review
-relation/13774126,Jhangi Sayedan,519.7,CDA illegal,"Jhangi Sayedaan Homes, H-15",illegal,,80.0,True,,needs review
-relation/8210737,Westridge,487.1,RDA approved,Eastridge Housing Scheme,approved,town planning approved over 391.59 kanal (transfer & mortgage deed is pending),88.9,True,,needs review
-way/1133776685,Qurtaba City,395.8,RDA illegal,TAB city,illegal,,80.0,True,,approved with conditions
-way/867010470,Mumtaz City,285.1,RDA illegal,Maaz city,illegal,,80.0,True,,approved
-way/867009416,Top City-1,278.8,RDA approved,Top City,approved,approved over an area measuring 9681 kanal,88.9,True,,needs review
-way/1298545883,Faisal Town Phase 1 - F18,266.2,RDA illegal,Faisal Town Phase II,illegal,,89.0,True,,needs review
+way/562144509,Bahria Enclave,1054.5,CDA illegal,Babar Enclave,illegal,,81.5,True,no,needs review
+relation/13774126,Jhangi Sayedan,519.7,CDA illegal,"Jhangi Sayedaan Homes, H-15",illegal,,80.0,True,no,no match on the lists
+relation/8210737,Westridge,487.1,RDA approved,Eastridge Housing Scheme,approved,town planning approved over 391.59 kanal (transfer & mortgage deed is pending),88.9,True,no,no match on the lists
+way/1133776685,Qurtaba City,395.8,RDA illegal,TAB city,illegal,,80.0,True,no,approved with conditions
+way/867010470,Mumtaz City,285.1,RDA illegal,Maaz city,illegal,,80.0,True,no,approved
+way/867009416,Top City-1,278.8,RDA approved,Top City,approved,approved over an area measuring 9681 kanal,88.9,True,yes,approved
+way/1298545883,Faisal Town Phase 1 - F18,266.2,RDA illegal,Faisal Town Phase II,illegal,,89.0,True,no,needs review
 way/1298545883,Faisal Town Phase 1 - F18,266.2,RDA approved,Faisal Hills-II,approved,"town planning approved over 7300 kanal, transfer & mortgage deed is under process",80.0,True,,needs review
-way/230099291,Morgah,251.0,RDA illegal,Morgah Hills (Land Sub Division),illegal,,80.0,True,,needs review
+way/230099291,Morgah,251.0,RDA illegal,Morgah Hills (Land Sub Division),illegal,,80.0,True,no,no match on the lists
 way/899885612,D-18 Engineering Co-Operative,242.6,RDA illegal,Engineer Cooperative Housing Society,illegal,,84.2,True,,needs review
-way/702048529,DHA Homes,224.8,RDA illegal,Adan homes (land sub-division),illegal,,84.2,True,,needs review
+way/702048529,DHA Homes,224.8,RDA illegal,Adan homes (land sub-division),illegal,,84.2,True,no,no match on the lists
 way/230629092,AL-HARAM CITY,219.3,RDA approved,Al Haram City Phase 1,approved,lop approved,89.0,True,,needs review
 way/230629092,AL-HARAM CITY,219.3,RDA illegal,Al Haram City (Phase-II),illegal,,89.0,True,,needs review
-way/902957350,Park View Absurdcity,191.5,CDA registered,Park View City Housing Scheme,approved,LOP: Approved; NOC: Approved; 1067.90 Kanal,82.4,True,,needs review
-way/899734554,Police Foundation,182.2,CDA registered,National Police Foundation,approval incomplete,LOP: Approved; NOC: Cancelled; 1325 Kanal,80.0,True,,needs review
-way/899734554,Police Foundation,182.2,CDA illegal,"National Police Foundation, O-9",illegal,,80.0,True,,needs review
-way/899729904,Soan Gardens,182.1,CDA illegal,"Islamabad Saif Garden, Kirpa Road/Lehtrar Road",illegal,,81.8,True,,approval incomplete
-way/1135984804,OPF Housing,165.9,RDA illegal,OPF Housing Scheme,illegal,,100.0,False,,approved
+way/902957350,Park View Absurdcity,191.5,CDA registered,Park View City Housing Scheme,approved,LOP: Approved; NOC: Approved; 1067.90 Kanal,82.4,True,yes,larger than approved
+way/899734554,Police Foundation,182.2,CDA registered,National Police Foundation,approval incomplete,LOP: Approved; NOC: Cancelled; 1325 Kanal,80.0,True,no,illegal
+way/899734554,Police Foundation,182.2,CDA illegal,"National Police Foundation, O-9",illegal,,80.0,True,yes,illegal
+way/899729904,Soan Gardens,182.1,CDA illegal,"Islamabad Saif Garden, Kirpa Road/Lehtrar Road",illegal,,81.8,True,no,approval incomplete
+way/1135984804,OPF Housing,165.9,RDA illegal,OPF Housing Scheme,illegal,,100.0,False,no,approved
 way/1521210833,MPCHS Block-E,158.0,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,,needs review
-way/1014286385,Taj Residencia,157.4,RDA illegal,Wah Residencia,illegal,,85.7,True,,approved with conditions
+way/1014286385,Taj Residencia,157.4,RDA illegal,Wah Residencia,illegal,,85.7,True,no,approved with conditions
 way/820414071,MPCHS Block-B,144.8,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,,needs review
 way/1521240525,MPCHS Block-C,138.8,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,,needs review
-way/899731818,PWD Housing Society,110.7,CDA illegal,Pak PWD Employees Housing Scheme,illegal,,80.0,True,,needs review
+way/899731818,PWD Housing Society,110.7,CDA illegal,Pak PWD Employees Housing Scheme,illegal,,80.0,True,yes,illegal
 way/1300535343,F17 Multi Professionals Cooperative Housing Society - MPCHS Islamabad,108.2,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,80.0,True,,needs review
-way/566734600,Safari Valley Usman Black,108.1,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,,needs review
-way/899887280,Margalla View,105.6,CDA illegal,"Mid Margalla, Shah Allah Ditta",illegal,,80.0,True,,approval incomplete
-way/895018178,Naval Anchorage,104.6,CDA illegal,"Naval Anchorage (Extension), Zone-4",illegal,,80.0,True,,approved
-way/1298722691,Supreme Court Housing Society,92.5,CDA registered,Supreme Court Employees Housing Scheme,approved,LOP: Approved; NOC: Issued; 2222.06 Kanal,80.0,True,,needs review
+way/566734600,Safari Valley Usman Black,108.1,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,yes,approved
+way/899887280,Margalla View,105.6,CDA illegal,"Mid Margalla, Shah Allah Ditta",illegal,,80.0,True,no,approval incomplete
+way/895018178,Naval Anchorage,104.6,CDA illegal,"Naval Anchorage (Extension), Zone-4",illegal,,80.0,True,no,approved
+way/1298722691,Supreme Court Housing Society,92.5,CDA registered,Supreme Court Employees Housing Scheme,approved,LOP: Approved; NOC: Issued; 2222.06 Kanal,80.0,True,yes,approved
 way/820412514,MPCHS Block-A,91.7,RDA illegal,Multi Professionals Cooperative Housing Society Phase II,illegal,,83.3,True,,needs review
-way/899740002,Media Town,78.1,CDA illegal,"Madina Town, Khanna Dak/Islamabad Expressway",illegal,,85.7,True,,needs review
-way/899740002,Media Town,78.1,RDA illegal,Media Enclave,illegal,,80.0,True,,needs review
+way/899740002,Media Town,78.1,CDA illegal,"Madina Town, Khanna Dak/Islamabad Expressway",illegal,,85.7,True,no,no match on the lists
+way/899740002,Media Town,78.1,RDA illegal,Media Enclave,illegal,,80.0,True,no,no match on the lists
 way/567159496,Bahria Town Sector E,78.0,RDA illegal,Bahria Town,illegal,,80.0,True,,needs review
-way/441253599,Zaraj Town Housing Society,75.6,CDA registered,Zaraj Housing,approved,LOP: Approved; NOC: Issued; 1564 Kanal,80.0,True,,needs review
+way/441253599,Zaraj Town Housing Society,75.6,CDA registered,Zaraj Housing,approved,LOP: Approved; NOC: Issued; 1564 Kanal,80.0,True,yes,approved
 way/498938191,F O E C H S,69.3,RDA approved,Foreign Office Employees Cooperative Housing Society,approved,town planning approved over 1638.50 kanal (transfer deed is submitted but mortgage deed pending),80.0,True,,needs review
 way/498938191,F O E C H S,69.3,RDA illegal,Federation of Employees Cooperative Housing Society,illegal,,80.0,True,,needs review
-way/263921846,Farash Town,66.8,CDA illegal,"University Enclave Lehtrar Road, Farash Town",illegal,,80.0,True,,needs review
-way/498938224,Chakra,63.6,RDA illegal,Chakra Enclave / Al-Hamad Homes,illegal,,80.0,True,,needs review
+way/263921846,Farash Town,66.8,CDA illegal,"University Enclave Lehtrar Road, Farash Town",illegal,,80.0,True,no,village
+way/498938224,Chakra,63.6,RDA illegal,Chakra Enclave / Al-Hamad Homes,illegal,,80.0,True,no,no match on the lists
 relation/12138172,Bahria Town Awami Villas 3,60.1,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,80.0,True,,needs review
-way/1495773685,Safari Valley Umar Block,57.7,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,,needs review
-way/441284307,Safari Valley Abu Bakar Block,55.5,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,,needs review
+way/1495773685,Safari Valley Umar Block,57.7,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,yes,approved
+way/441284307,Safari Valley Abu Bakar Block,55.5,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,yes,approved
 way/899736459,Pakistan Town,53.5,CDA illegal,"Pakistan Town, Phase-II",illegal,,89.0,True,,needs review
 way/441423523,Safari Valley Rafi Block,49.8,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,,needs review
 way/441423523,Safari Valley Rafi Block,49.8,RDA illegal,Raffi Block Bahria Town,illegal,,80.0,True,,needs review
@@ -48,42 +48,42 @@ way/1300534964,F17 T & T Society,41.3,RDA illegal,T&T housing society,illegal,,8
 way/1300534964,F17 T & T Society,41.3,CDA registered,T & T Employees Cooperative Housing Society,approved,LOP: Approved; NOC: Issued; 1194.7 Kanal,80.0,True,,needs review
 way/1300534964,F17 T & T Society,41.3,RDA approved,T & T Employees Cooperative Housing Society,approved,town planning approved,80.0,True,,needs review
 way/508430375,"Model Town, Humak",39.4,CDA registered,Islamabad Model Town,approval incomplete,LOP: Approved; NOC: Not Issued; 423 Kanal,80.0,True,,needs review
-way/508430375,"Model Town, Humak",39.4,CDA illegal,Ali Model Town,illegal,,80.0,True,,needs review
-way/441415789,Safari Valley Ali Block,36.6,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,,needs review
+way/508430375,"Model Town, Humak",39.4,CDA illegal,Ali Model Town,illegal,,80.0,True,no,needs review
+way/441415789,Safari Valley Ali Block,36.6,RDA approved,Safari Valley,approved,approved by tma over 6199.81 kanal (revised plan is under processin rda),80.0,True,yes,approved
 way/1590420551,Bahria Garden City Zone 1,35.3,CDA registered,Bahria Garden City,approval incomplete,LOP: Approved; NOC: Not Issued; 3232.4 Kanal,83.7,True,,needs review
 way/1590420551,Bahria Garden City Zone 1,35.3,CDA illegal,"Bahria Garden City (Extension), Zone-5",illegal,,80.0,True,,needs review
-relation/13773096,Faisal Colony,35.0,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,,needs review
-way/981598573,Faisal Colony,34.6,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,,needs review
-way/263922409,Rawal Town,33.7,CDA illegal,Koral Town,illegal,,80.0,True,,needs review
-way/899725430,Soan Garden Extension,31.6,CDA registered,Soan Garden Housing Scheme,approval incomplete,LOP: Approved; NOC: Cancelled; 2985 Kanal,80.0,True,,illegal
-way/498929191,Government Employees Cooperative Housing Society,30.1,CDA registered,Federal Government Employees Housing Foundation (FGEHF),approval incomplete,LOP: Approved; NOC: Not Issued; 3090 Kanal,80.0,True,,needs review
+relation/13773096,Faisal Colony,35.0,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,no,no match on the lists
+way/981598573,Faisal Colony,34.6,CDA registered,Faisal Residencia Housing Scheme,approval incomplete,LOP: Approved; NOC: Not Issued; 1220.60 Kanal,80.0,True,no,no match on the lists
+way/263922409,Rawal Town,33.7,CDA illegal,Koral Town,illegal,,80.0,True,no,no match on the lists
+way/899725430,Soan Garden Extension,31.6,CDA registered,Soan Garden Housing Scheme,approval incomplete,LOP: Approved; NOC: Cancelled; 2985 Kanal,80.0,True,no,illegal
+way/498929191,Government Employees Cooperative Housing Society,30.1,CDA registered,Federal Government Employees Housing Foundation (FGEHF),approval incomplete,LOP: Approved; NOC: Not Issued; 3090 Kanal,80.0,True,no,no match on the lists
 way/567157925,Bahria Town Club City,29.6,RDA illegal,Bahria Town,illegal,,80.0,True,,needs review
 way/567154489,Bahria Town Sector N,25.5,RDA illegal,Bahria Town,illegal,,80.0,True,,needs review
 way/1577431534,Bahria Garden City Zone 4,24.8,CDA registered,Bahria Garden City,approval incomplete,LOP: Approved; NOC: Not Issued; 3232.4 Kanal,83.7,True,,needs review
 way/1577431534,Bahria Garden City Zone 4,24.8,CDA illegal,"Bahria Garden City (Extension), Zone-5",illegal,,80.0,True,,needs review
 way/899751858,Accounts Group Officer Cooperative Housing Society,23.3,RDA illegal,Account Group Officers Cooperative Housing Scheme,illegal,,95.5,False,,needs review
-way/1384314614,Khalid Colony Phase 2,21.7,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
-way/899735189,Doctors Housing Society,16.6,CDA illegal,"Doctors Enclave, Park Road",illegal,,80.0,True,,needs review
+way/1384314614,Khalid Colony Phase 2,21.7,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,no,village
+way/899735189,Doctors Housing Society,16.6,CDA illegal,"Doctors Enclave, Park Road",illegal,,80.0,True,no,no match on the lists
 way/1144636896,Police Foundation Housing Society,16.6,RDA illegal,National Police Foundation Cooperative Housing Society,illegal,,80.0,True,,needs review
-way/899755156,CBR Town Block B,16.1,CDA registered,CBR Town,approved,LOP: Approved; NOC: Issued; 1687.85 Kanal,80.0,True,,needs review
-way/899519555,Safari Villas 3,15.5,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,80.0,True,,needs review
-way/1497602099,Safari Villas 2,15.4,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),100.0,False,,needs review
-way/1497602099,Safari Villas 2,15.4,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,81.1,True,,needs review
-way/263921788,Gulberg Town,15.0,RDA illegal,Gulberg Town,illegal,,100.0,False,,needs review
-way/263921788,Gulberg Town,15.0,CDA registered,Gulberg Greens Farm Housing Scheme,approved,LOP: Approved; NOC: Issued; 3862 Kanal,80.0,True,,needs review
-way/263921788,Gulberg Town,15.0,CDA illegal,Gulberg Town (1&2) Lehtrar Road,illegal,,80.0,True,,needs review
-way/1495772394,Sector B Safari Homes,14.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
+way/899755156,CBR Town Block B,16.1,CDA registered,CBR Town,approved,LOP: Approved; NOC: Issued; 1687.85 Kanal,80.0,True,yes,approved
+way/899519555,Safari Villas 3,15.5,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,80.0,True,no,no match on the lists
+way/1497602099,Safari Villas 2,15.4,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),100.0,False,yes,lists disagree
+way/1497602099,Safari Villas 2,15.4,CDA illegal,Bahria Safari Villas-II Housing Scheme,illegal,,81.1,True,yes,lists disagree
+way/263921788,Gulberg Town,15.0,RDA illegal,Gulberg Town,illegal,,100.0,False,,illegal
+way/263921788,Gulberg Town,15.0,CDA registered,Gulberg Greens Farm Housing Scheme,approved,LOP: Approved; NOC: Issued; 3862 Kanal,80.0,True,no,illegal
+way/263921788,Gulberg Town,15.0,CDA illegal,Gulberg Town (1&2) Lehtrar Road,illegal,,80.0,True,yes,illegal
+way/1495772394,Sector B Safari Homes,14.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal
 way/899755829,Accounts Group Officer Cooperative Housing Society,14.5,RDA illegal,Account Group Officers Cooperative Housing Scheme,illegal,,95.5,False,,needs review
-way/441285651,Khalid Block,11.5,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
-way/441166833,Sector F Safari Homes,11.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
-way/396565497,"B - Block, New City, Phase 2",9.3,RDA approved,New City Housing Scheme (Phase-II),approved,"approved by tma hassan abdal over 1832 kanal, planning permission for 2005 kanal is under process in rda",80.0,True,,needs review
-way/396565497,"B - Block, New City, Phase 2",9.3,RDA illegal,New Islamabad City,illegal,,80.0,True,,needs review
-way/441286128,Sector C Safari Homes,8.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
+way/441285651,Khalid Block,11.5,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal
+way/441166833,Sector F Safari Homes,11.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal
+way/396565497,"B - Block, New City, Phase 2",9.3,RDA approved,New City Housing Scheme (Phase-II),approved,"approved by tma hassan abdal over 1832 kanal, planning permission for 2005 kanal is under process in rda",80.0,True,yes,approved
+way/396565497,"B - Block, New City, Phase 2",9.3,RDA illegal,New Islamabad City,illegal,,80.0,True,no,approved
+way/441286128,Sector C Safari Homes,8.9,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal
 way/567157595,Bahria Town Awais Block,7.6,RDA illegal,Bahria Town,illegal,,80.0,True,,needs review
 way/441169835,Awami Villas 2,6.6,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,,needs review
-way/441169835,Awami Villas 2,6.6,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,,needs review
+way/441169835,Awami Villas 2,6.6,RDA approved,Safari Villas-II,approved,town planning approved over 310.75 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,no,needs review
 way/441166723,Awami Villas 1,4.1,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,,needs review
-way/441166723,Awami Villas 1,4.1,RDA approved,Safari Villas-I,approved,town planning approved over 562.05 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,,needs review
-way/1495364725,Sector A Safari Homes,3.0,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
+way/441166723,Awami Villas 1,4.1,RDA approved,Safari Villas-I,approved,town planning approved over 562.05 kanal (transfer deed & bank guarantee is submitted in place of mortgage deed),82.8,True,no,needs review
+way/1495364725,Sector A Safari Homes,3.0,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal
 way/1494694210,Awami Villas 5,2.0,RDA illegal,Saadi Homes / Awami Villas / Executive Homes,illegal,,89.0,True,,needs review
-way/1495772399,Sector C-Extension Safari Homes,1.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,,needs review
+way/1495772399,Sector C-Extension Safari Homes,1.3,RDA illegal,Safari Homes & Khalid Block Bahria Town,illegal,,80.0,True,yes,illegal

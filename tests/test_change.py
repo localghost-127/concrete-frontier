@@ -1,6 +1,6 @@
 import numpy as np
 
-from frontier.change import agreement, bounds, conversion_year, matched_interval, matched_share, patch_area, reversal_year
+from frontier.change import agreement, bounds, conversion_year, matched_interval, weighted_share, matched_share, patch_area, reversal_year
 
 YEARS = [2017, 2018, 2019, 2020, 2021]
 
@@ -69,3 +69,11 @@ def test_matched_interval_brackets_the_shares_and_has_no_width_for_identical_blo
     same = np.tile(np.arange(1000), 40)
     (a, b), (c, d) = matched_interval(same % 3 == 0, same % 5, same % 2 == 0, same % 2 == 1, block, 50)
     assert np.isclose(a, b) and np.isclose(c, d)
+
+
+def test_weighted_share_matches_the_wilson_interval_and_widens_with_uneven_weights():
+    hit = np.array([1] * 5 + [0] * 20)
+    even = weighted_share(hit, np.ones(25))
+    assert np.allclose(even, (0.2, 0.0886, 0.3913), atol=1e-3)  # textbook values for 5 of 25
+    p, low, high = weighted_share(hit, np.where(np.arange(25) % 5 == 0, 4, 1))
+    assert p == 0.2 and low < even[1] and high > even[2]

@@ -64,7 +64,8 @@ def spot_check(year, unchanged, place, names, transform, group):
     p = gpd.GeoSeries(gpd.points_from_xy(d.x, d.y), crs=32643).to_crs(4326)
     d['lat'], d['lon'] = p.y.round(6), p.x.round(6)
     d['google_earth'] = [f'https://earth.google.com/web/search/{a:.6f},{b:.6f}' for a, b in zip(d.lat, d.lon)]
-    d['what_is_there_2017'] = d['what_is_there_now'] = d['notes'] = ''
+    for column in ('class_2017', 'class_2021', 'image_2017', 'image_2021', 'what_is_there_2017', 'what_is_there_2021', 'notes'):
+        d[column] = ''
     d = d.drop(columns=['x', 'y']).sample(frac=1, random_state=1)
     d.insert(0, 'id', range(1, len(d) + 1))
     key = ['map_says', 'year_built_in_map', 'scheme_group']  # kept apart so that the answers aren't nudged by the map
