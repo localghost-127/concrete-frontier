@@ -71,7 +71,7 @@ Distances are to the nearest of the five roads in `config/osm_tags.yaml`, worked
 - PWD Housing Society: CDA's illegal list has one PWD entry, Pak PWD Employees Housing Scheme, under Zone 5, and this is the only PWD scheme mapped there.
 - Safari Homes and Khalid Block: RDA's entry names the two together, at Takht Pari, and on the map they are neighbours. One of the Safari Homes sectors, E, is on the Islamabad side of the boundary, but it belongs to the same scheme.
 
-When a name is ruled out, the next closest one on the same list is looked at, until none scores 80 or more. A no means a different name, or another phase or place. A blank means the outline could be the listed phase or its neighbour, or that two entries fit equally well.
+When a name is ruled out, the next closest one on the same list is looked at, until one is accepted or left open, or none scores 80 or more. A no means a different name, or another phase or place. A blank means the outline could be the listed phase or its neighbour, or that two entries fit equally well.
 
 ## Spot check
 
