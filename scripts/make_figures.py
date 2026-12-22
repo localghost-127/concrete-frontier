@@ -143,8 +143,8 @@ def main():
     fig.subplots_adjust(0.01, 0.045, 0.99, 0.84)
     ax.imshow(paint([(block_mean(built[w], m) * 0.28, GREY), (block_mean(year[w] > 0, m) * 0.6, GREY)], small), extent=ext)
     styles = [(['no match on the lists', 'name too general', 'needs review'], GREY, 0.15, 'no clear match on either list'),
-              (['approved with conditions', 'larger than approved', 'approval incomplete'], THIRD, 0.5,
-               'approval incomplete or conditional, or outline much larger than the approved area'),
+              (['approved with conditions', 'larger than approved', 'approval incomplete', 'lists disagree'], THIRD, 0.5,
+               'approval incomplete or conditional, outline much larger than approved, or lists disagree'),
               (['illegal'], SECOND, 0.5, 'on a CDA or RDA list of illegal schemes'),
               (['approved'], ACCENT, 0.55, 'on a CDA or RDA list of approved schemes')]
     for groups, colour, alpha, _ in styles:
